@@ -4,26 +4,513 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Découvrez Klivio, votre plateforme de formations en ligne.">
     <title>Klivio - Formations en ligne</title>
+
+    <!-- Police Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Bienvenue chez Klivio</h1>
-        <p>Votre plateforme de formations en ligne.</p>
+    <!-- HEADER -->
+    <header class="header">
+
+        <nav class="navigation">
+
+            <a href="#" class="logo">
+                <img src="../assets/images/logo.png" alt="Logo Klivio">
+            </a>
+
+            <a href="#formations-populaires">Les formations</a>
+
+            <form class="search-form">
+                <input type="search" placeholder="Rechercher...">
+                <button type="submit" aria-label="Rechercher">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+
+            <div class="navigation-buttons">
+                <a href="#connexion" class="button-login">Connexion</a>
+                <a href="#inscription" class="button-register">Inscription</a>
+            </div>
+
+        </nav>
+
     </header>
 
+
     <main>
-        <section>
-            <h2>Nos formations</h2>
-            <p>Découvrez prochainement nos formations.</p>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="hero-content">
+                <h1>KLIVIO, L'ALLIÉ DE VOTRE PROGRESSION</h1>
+
+                <p>LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</p>
+
+                <a href="#formations-populaires" class="hero-button">
+                    En savoir plus
+                </a>
+            </div>
+
         </section>
+
+
+        <!-- FORMATIONS POPULAIRES -->
+        <section id="formations-populaires" class="popular-courses">
+
+            <h2>Les formations populaires</h2>
+
+            <div class="courses-container">
+
+                <article class="course-card">
+                    <img src="../assets/images/img-course.png" alt="Illustration de la formation Parler en public">
+
+                    <span class="course-price">15,99 €</span>
+
+                    <h3>Parler en public</h3>
+                    <p class="course-author">Sonia Lefèvre | Coach prise de parole</p>
+
+                    <div class="course-rating" aria-label="5 étoiles">
+                        ★★★★★
+                    </div>
+
+                    <p>Gagnez en aisance et captez votre auditoire.</p>
+                </article>
+
+
+                <article class="course-card">
+                    <img src="../assets/images/img-course.png" alt="Illustration de la formation Gérer le stress">
+
+                    <span class="course-price">15,99 €</span>
+
+                    <h3>Gérer le stress</h3>
+                    <p class="course-author">Lucie Caron | Formatrice</p>
+
+                    <div class="course-rating" aria-label="5 étoiles">
+                        ★★★★★
+                    </div>
+
+                    <p>Apprenez à rester serein face aux défis.</p>
+                </article>
+
+
+                <article class="course-card">
+                    <img src="../assets/images/img-course.png" alt="Illustration de la formation Travailler en équipe">
+
+                    <span class="course-price">15,99 €</span>
+
+                    <h3>Travailler en équipe</h3>
+                    <p class="course-author">David Moreau | Expert</p>
+
+                    <div class="course-rating" aria-label="5 étoiles">
+                        ★★★★★
+                    </div>
+
+                    <p>Collaborez efficacement, même à distance.</p>
+                </article>
+
+
+                <article class="course-card">
+                    <img src="../assets/images/img-course.png" alt="Illustration de la formation Gérer son temps">
+
+                    <span class="course-price">15,99 €</span>
+
+                    <h3>Gérer son temps</h3>
+                    <p class="course-author">Claire Dumas | Coach organisation</p>
+
+                    <div class="course-rating" aria-label="5 étoiles">
+                        ★★★★★
+                    </div>
+
+                    <p>Optimisez vos journées et gagnez en efficacité.</p>
+                </article>
+
+            </div>
+
+            <a href="#formations-recentes" class="section-button">
+                Voir plus de formations
+            </a>
+
+        </section>
+
+
+        <!-- FORMATIONS RECENTES -->
+        <section id="formations-recentes" class="recent-courses">
+
+            <h2>Les formations récentes</h2>
+
+            <div class="courses-container">
+
+                <article class="course-card">
+                    <img src="../assets/images/img-course.png" alt="Illustration de la formation Mieux communiquer">
+
+                    <span class="course-price">15,99 €</span>
+
+                    <h3>Mieux communiquer</h3>
+                    <p class="course-author">Julien Martin | Coach en comm.</p>
+
+                    <div class="course-rating" aria-label="5 étoiles">
+                        ★★★★★
+                    </div>
+
+                    <p>Améliorez vos échanges et votre impact au quotidien.</p>
+                </article>
+
+
+                <article class="course-card">
+                    <img src="../assets/images/img-course.png"
+                        alt="Illustration de la formation Maîtriser ses émotions">
+
+                    <span class="course-price">15,99 €</span>
+
+                    <h3>Maîtriser ses émotions</h3>
+                    <p class="course-author">Anaël Noël | Psychologue</p>
+
+                    <div class="course-rating" aria-label="5 étoiles">
+                        ★★★★★
+                    </div>
+
+                    <p>Apprenez à comprendre et gérer vos émotions.</p>
+                </article>
+
+
+                <article class="course-card">
+                    <img src="../assets/images/img-course.png"
+                        alt="Illustration de la formation Résoudre les problèmes">
+
+                    <span class="course-price">15,99 €</span>
+
+                    <h3>Résoudre les problèmes</h3>
+                    <p class="course-author">Thomas Rivière | Expert</p>
+
+                    <div class="course-rating" aria-label="5 étoiles">
+                        ★★★★★
+                    </div>
+
+                    <p>Développez votre esprit d'analyse et trouvez des solutions.</p>
+                </article>
+
+
+                <article class="course-card">
+                    <img src="../assets/images/img-course.png" alt="Illustration de la formation Leadership positif">
+
+                    <span class="course-price">15,99 €</span>
+
+                    <h3>Leadership positif</h3>
+                    <p class="course-author">Marc Nguyen | Consultant</p>
+
+                    <div class="course-rating" aria-label="5 étoiles">
+                        ★★★★★
+                    </div>
+
+                    <p>Inspirez, motivez et faites avancer votre équipe.</p>
+                </article>
+
+            </div>
+
+            <a href="#contact" class="section-button">
+                Voir plus de formations
+            </a>
+
+        </section>
+
+
+        <!-- AVIS CLIENTS -->
+        <section class="testimonials">
+
+            <h2>AVIS CLIENTS</h2>
+
+            <div class="testimonials-container">
+
+                <article class="testimonial-card">
+
+                    <img src="../assets/images/juliette.png" alt="Portrait de Juliette">
+
+                    <h3>Juliette</h3>
+
+                    <div class="course-rating" aria-label="5 étoiles">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        J'ai trouvé le parcours très bien structuré, vidéo, cas pratiques
+                        et quiz pertinents et bien progressifs qui m'ont permis d'approfondir
+                        immédiatement les notions. L'interface est claire et la progression
+                        est motivante : parfait pour se former en autonomie.
+                    </p>
+
+                </article>
+
+
+                <article class="testimonial-card">
+
+                    <img src="../assets/images/camille.png" alt="Portrait de Camille">
+
+                    <h3>Camille</h3>
+
+                    <div class="course-rating" aria-label="5 étoiles">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        Bon équilibre entre théorie et pratique ! Les chapitres sont détaillés,
+                        et le support et les correctifs nous sont toujours envoyés.
+                        Idéal pour démarrer et progresser rapidement.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- AVANTAGES KLIVIO -->
+        <section class="advantages">
+
+            <div class="advantages-content">
+
+                <h2>LES AVANTAGES KLIVIO</h2>
+
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                        Suivi de sa progression
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-pen-to-square"></i>
+                        Exercices et QCM pour la mise en pratique
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-download"></i>
+                        Possibilité de télécharger/imprimer les formations
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-star"></i>
+                        Contenu qualitatif et vérifié
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        Suivi en autonomie, 24h/24, 7j/7
+                    </li>
+
+                    <li>
+                        <i class="fa-regular fa-comment"></i>
+                        Espaces d'échanges dédiés pour poser ses questions
+                        sur les formations
+                    </li>
+                </ul>
+
+            </div>
+
+            <img src="../assets/images/avantages.png" alt="Une personne travaillant sur son ordinateur">
+
+        </section>
+
+
+        <!-- ESPACE FORMATEURS -->
+        <section class="become-author">
+
+            <img src="../assets/images/become-author.png" alt="Espace de travail d'un formateur">
+
+            <div class="author-content">
+
+                <h2>CRÉEZ VOS FORMATIONS AVEC KLIVIO</h2>
+
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-share-nodes"></i>
+                        Commission unique, au pourcentage sur les ventes
+                    </li>
+
+                    <li>
+                        <i class="fa-regular fa-heart"></i>
+                        Mise en avant sur la plateforme
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-pen"></i>
+                        Contrôle total sur le cours : contenu, prix
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-gear"></i>
+                        Fonctionnalités avancées : espace commentaires,
+                        possibilité de créer des QCM, exercices, vidéos,
+                        téléchargement en PDF, suivi des statistiques des ventes,
+                        gestion de codes promos, gestion de la facturation, etc.
+                    </li>
+
+                    <li>
+                        <i class="fa-regular fa-file-lines"></i>
+                        Le professeur reste 100% propriétaire de sa formation
+                        et conserve tous ses droits d'auteur
+                    </li>
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- A PROPOS -->
+        <section class="about">
+
+            <div class="about-content">
+
+                <h2>À PROPOS DE KLIVIO</h2>
+
+                <p>
+                    Chez Klivio, nous défendons des valeurs fondamentales qui
+                    définissent notre approche éducative. Nous nous engageons à
+                    assurer une rémunération équitable avec les créateurs de
+                    contenu, reconnaissant la qualité de leur travail.
+                </p>
+
+                <p>
+                    Favorisant l'autonomie d'apprentissage, notre plateforme
+                    offre à la flexibilité nécessaire pour explorer divers sujets.
+                    La transparence est au cœur de notre démarche, garantissant
+                    une clarté totale sur les formations que les instructeurs
+                    proposent. Ensemble, ces valeurs forment le socle d'une
+                    mission d'offrir des opportunités d'apprentissage de qualité.
+                </p>
+
+            </div>
+
+            <div class="about-logo">
+                <img src="../assets/images/logo.png" alt="Logo Klivio">
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact">
+
+            <h2>NOUS CONTACTER</h2>
+
+            <form class="contact-form">
+
+                <div class="contact-fields">
+
+                    <input type="text" name="name" placeholder="Nom" required>
+
+                    <input type="email" name="email" placeholder="Email" required>
+
+                </div>
+
+                <textarea name="message" placeholder="Votre message" required></textarea>
+
+                <button type="submit">Envoyer</button>
+
+            </form>
+
+        </section>
+
     </main>
 
-    <footer>
-        <p>&copy; 2026 Klivio - Tous droits réservés.</p>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <a href="#" class="footer-logo">
+                <img src="../assets/images/logo.png" alt="Logo Klivio">
+            </a>
+
+
+            <div class="footer-links">
+
+                <h3>Mentions légales</h3>
+
+                <ul>
+                    <li><a href="#footer">CGU</a></li>
+                    <li><a href="#footer">CGV</a></li>
+                    <li><a href="#footer">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-coordinates">
+
+                <h3>Coordonnées</h3>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    1 rue de la République, 75001 Paris
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    01 23 45 67 89
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    contact@klivio.fr
+                </p>
+
+            </div>
+
+
+            <div class="footer-buttons">
+
+                <a href="#connexion" class="button-login">Connexion</a>
+                <a href="#inscription" class="button-register">Inscription</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© Klivio - 2025</p>
+
+            <div class="social-links">
+
+                <span>Suivez-nous</span>
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+                <a href="#" aria-label="X">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+            </div>
+
+        </div>
+
     </footer>
 
 </body>
