@@ -11,7 +11,7 @@ Deux versions du site ont été développées :
 - **Tailwind CSS** : seconde intégration utilisant le framework Tailwind CSS.
 
 ## Démonstrations
-
+- Accueil : https://charafattou86-hue.github.io/Klivio/ 
 - Version HTML / CSS : https://charafattou86-hue.github.io/Klivio/html-css/
 - Version Tailwind CSS : https://charafattou86-hue.github.io/Klivio/tailwind/
 
