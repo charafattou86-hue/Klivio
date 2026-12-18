@@ -1,0 +1,25 @@
+{
+  "name": "klivio",
+  "version": "1.0.0",
+  "description": "Klivio - intégration web HTML/CSS et Tailwind CSS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/charafattou86-hue/Klivio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/charafattou86-hue/Klivio/issues"
+  },
+  "homepage": "https://github.com/charafattou86-hue/Klivio#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

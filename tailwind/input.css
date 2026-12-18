@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+/* Couleurs et police du site */
+@theme {
+    --font-sans: "Montserrat", sans-serif;
+
+    --color-navy: #302B26;
+    --color-gold: #B99A65;
+    --color-cream: #F4F0E8;
+    --color-sand: #E9DFC9;
+}
+
+/* Réglages généraux */
+@layer base {
+
+    /* Espacement des lettres */
+    * {
+        letter-spacing: -0.015em;
+    }
+
+    /* Contour visible lors de la navigation au clavier */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    summary:focus-visible {
+        outline: 2px solid var(--color-gold);
+        outline-offset: 2px;
+    }
+}
+
+/* Icônes des listes */
+@layer components {
+
+    /* Style commun aux icônes */
+    .sprite-icon {
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: block;
+        width: 30px;
+        height: 30px;
+        background-repeat: no-repeat;
+    }
+
+    /* Sprite doré : section avantages */
+    .sprite-icon-gold {
+        background-image: url("../assets/images/icones_dore.png");
+    }
+
+    .sprite-icon-gold-1 {
+        background-position: 0 0;
+    }
+
+    .sprite-icon-gold-2 {
+        background-position: 0 -45px;
+    }
+
+    .sprite-icon-gold-3 {
+        background-position: 0 -90px;
+    }
+
+    .sprite-icon-gold-4 {
+        background-position: 0 -140px;
+    }
+
+    .sprite-icon-gold-5 {
+        background-position: 0 -187px;
+    }
+
+    .sprite-icon-gold-6 {
+        background-position: 0 -235px;
+    }
+
+    /* Sprite blanc : section créateurs */
+    .sprite-icon-white {
+        background-image: url("../assets/images/icones-blancs.png");
+    }
+
+    .sprite-icon-white-1 {
+        background-position: 0 0;
+    }
+
+    .sprite-icon-white-2 {
+        background-position: 0 -48px;
+    }
+
+    .sprite-icon-white-3 {
+        background-position: 0 -95px;
+    }
+
+    .sprite-icon-white-4 {
+        background-position: 0 -140px;
+    }
+
+    .sprite-icon-white-5 {
+        background-position: 0 -299px;
+    }
+}
