@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Page entière : contenu centré au milieu de l'écran */
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    background-color: #152237;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Titre "Klivio" */
+h1 {
+    font-size: 48px;
+}
+
+/* Phrase sous le titre */
+p {
+    margin-bottom: 40px;
+    color: #bdc8d8;
+}
+
+/* Les 2 cartes côte à côte */
+.versions {
+    display: flex;
+    gap: 20px;
+}
+
+/* Une carte (lien vers une version) */
+.versions a {
+    width: 300px;
+    padding: 28px 20px;
+    border: 1px solid #40516b;
+    border-radius: 14px;
+    background-color: #20334e;
+    color: white;
+    text-decoration: none;
+}
+
+/* Carte survolée avec la souris */
+.versions a:hover {
+    background-color: #294464;
+}
+
+/* Contour quand on navigue avec la touche Tab */
+.versions a:focus-visible {
+    outline: 2px solid #44dd8a;
+    outline-offset: 2px;
+}
+
+/* Nom de la version */
+.versions strong {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+/* Petite description */
+.versions span {
+    color: #bdc8d8;
+    font-size: 14px;
+}
+
+/* Mobile : les cartes l'une sous l'autre */
+@media (max-width: 768px) {
+    .versions {
+        flex-direction: column;
+    }
+
+    .versions a {
+        width: 100%;
+    }
+}

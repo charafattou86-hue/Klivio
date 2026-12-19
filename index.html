@@ -1,55 +1,31 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Klivio - Choisir une version</title>
-    <style>
-        * { box-sizing: border-box; }
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #152237;
-            color: white;
-            font-family: Arial, sans-serif;
-            padding: 24px;
-        }
-        main { width: 100%; max-width: 700px; text-align: center; }
-        h1 { font-size: 3rem; margin-bottom: 12px; }
-        p { color: #bdc8d8; margin-bottom: 40px; }
-        .versions { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
-        a {
-            display: block;
-            padding: 28px 20px;
-            border: 1px solid #40516b;
-            border-radius: 14px;
-            color: white;
-            text-decoration: none;
-            background: #20334e;
-            transition: .2s;
-        }
-        a:hover { transform: translateY(-4px); background: #294464; }
-        a strong { display: block; font-size: 1.2rem; margin-bottom: 10px; }
-        a span { color: #bdc8d8; font-size: .9rem; }
-    </style>
+    <meta name="description"
+        content="Projet Klivio : choisissez la version HTML / CSS ou la version Tailwind CSS du site.">
+    <link rel="stylesheet" href="accueil.css">
+    <link rel="icon" type="image/png" href="favicon-html.png">
 </head>
+
 <body>
     <main>
         <h1>Klivio</h1>
         <p>Choisissez la version que vous souhaitez découvrir.</p>
         <div class="versions">
-            <a href="./html-css/">
+            <a href="html-css/">
                 <strong>Version HTML / CSS</strong>
                 <span>Intégration fidèle à la maquette</span>
             </a>
-            <a href="./tailwind/">
+            <a href="tailwind/">
                 <strong>Version Tailwind CSS</strong>
                 <span>Intégration avec Tailwind CSS</span>
             </a>
         </div>
     </main>
 </body>
+
 </html>

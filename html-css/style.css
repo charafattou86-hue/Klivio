@@ -1,27 +1,27 @@
-/* =====================================================
-   KLIVIO - Desktop (maquette 1680px) + Mobile (393px)
-   ===================================================== */
-
-
 /* ========== 1. BASE ========== */
 
 :root {
-    --navy: #152237;
-    --green: #44dd8a;
-    --blue: #15b7e2;
-    --grey: #f5f5f5;
-    --gradient: linear-gradient(96deg, var(--green) 8.7%, var(--blue) 100%);
+    --bleu-fonce: #152237;
+    --vert: #44dd8a;
+    --gris: #f5f5f5;
 }
 
 * {
     box-sizing: border-box;
     margin: 0;
+    letter-spacing: -0.015em;
 }
 
 body {
     font-family: "Montserrat", sans-serif;
     font-size: 16px;
-    color: var(--navy);
+    color: var(--bleu-fonce);
+}
+
+button,
+input,
+textarea {
+    font-family: inherit;
 }
 
 img {
@@ -39,79 +39,79 @@ ul {
     list-style: none;
 }
 
-/* Contenu centré, 100px de marge de chaque côté */
-.container {
+/* Bloc centré qui contient chaque section */
+.conteneur {
     max-width: 1680px;
     margin: 0 auto;
     padding: 0 100px;
 }
 
-/* Gros titres (Avis clients, Avantages, À propos, Contact...) */
-.title {
+/* Gros titres en majuscules */
+.titre {
     font-size: 40px;
     font-weight: 900;
     line-height: 36px;
-    letter-spacing: -0.6px;
     text-transform: uppercase;
 }
 
-/* Étoiles de notation (formations + avis) */
-.stars {
-    width: 116px;
-}
 
+/* ========== 2. ACCESSIBILITÉ ========== */
 
-/* ========== 2. ACCESSIBILITÉ (navigation au clavier) ========== */
-
+/* Contour vert quand on navigue avec la touche Tab */
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
-summary:focus-visible,
-.search:focus-within {
-    outline: 2px solid var(--green);
+summary:focus-visible {
+    outline: 2px solid var(--vert);
     outline-offset: 2px;
 }
 
 
 /* ========== 3. BOUTONS ========== */
 
-.btn {
+/* Bouton de base (blanc) */
+.bouton {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 130px;
     height: 40px;
-    border: 0;
+    border: none;
     border-radius: 6px;
-    background: #fff;
-    color: var(--navy);
-    font: 500 15px "Montserrat", sans-serif;
-    letter-spacing: -0.225px;
+    background-color: white;
+    color: var(--bleu-fonce);
+    font-size: 15px;
+    font-weight: 500;
     cursor: pointer;
 }
 
-.btn-gradient {
-    background: var(--gradient);
+/* Bouton Inscription */
+.bouton-degrade {
+    background-image: linear-gradient(96deg, #44dd8a 9%, #15b7e2 100%);
 }
 
-.btn-green {
-    background: var(--green);
+/* Bouton Envoyer du formulaire */
+.bouton-vert {
+    background-color: var(--vert);
 }
 
-.btn-navy {
-    background: var(--navy);
-    color: #fff;
+/* Bouton "Voir plus" de la première section formations */
+.bouton-bleu {
+    background-color: var(--bleu-fonce);
+    color: white;
 }
 
-.btn-wide {
+/* Boutons "Voir plus de formations" */
+.bouton-voir-plus {
     width: 225px;
+    margin: 45px auto 0;
 }
 
-/* Deux boutons côte à côte (Connexion / Inscription) */
-.buttons {
+/* Connexion + Inscription côte à côte */
+.boutons {
     display: flex;
-    gap: 19px;
+    gap: 20px;
 }
 
 
@@ -119,373 +119,340 @@ summary:focus-visible,
 
 header {
     height: 80px;
-    background: var(--navy);
-    color: #fff;
+    background-color: var(--bleu-fonce);
+    color: white;
 }
 
-header .container {
+header .conteneur {
     position: relative;
     display: flex;
     align-items: center;
     height: 100%;
-    padding: 0 101px 0 97px;
 }
 
-.logo {
+/* Logo en haut à gauche */
+.logo-header {
     height: 31px;
+    max-width: none;
 }
 
-.nav-link {
-    width: 110px;
-    margin-left: 167px;
-    text-align: center;
+/* Lien "Les formations" */
+.lien-menu {
+    margin-left: 170px;
     font-size: 15px;
     font-weight: 500;
-    letter-spacing: -0.225px;
 }
 
-.search {
+/* Barre de recherche */
+.recherche {
     display: flex;
     align-items: center;
-    flex: 0 1 479px;
-    min-width: 0;
+    flex: 1;
+    max-width: 480px;
     height: 42px;
-    margin-left: 142px;
-    border: 1px solid #fff;
+    margin-left: 140px;
+    border: 1px solid white;
     border-radius: 6px;
 }
 
-.search input {
+.recherche input {
     flex: 1;
-    min-width: 0;
-    padding: 0 0 0 19px;
-    border: 0;
-    outline: 0;
-    background: transparent;
-    color: #fff;
-    font: 500 15px "Montserrat", sans-serif;
-    letter-spacing: -0.225px;
+    padding-left: 20px;
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
 }
 
-.search input::placeholder {
-    color: #fff;
-    opacity: 1;
+.recherche input::placeholder {
+    color: white;
 }
 
-.search button {
-    margin-right: 11px;
+/* Bouton loupe */
+.recherche button {
+    margin-right: 10px;
     padding: 0;
-    border: 0;
-    background: transparent;
+    border: none;
+    background-color: transparent;
     cursor: pointer;
 }
 
-.search button img {
+.recherche button img {
     width: 20px;
 }
 
-header .buttons {
+/* Connexion + Inscription poussés à droite */
+header .boutons {
     margin-left: auto;
 }
 
-.menu {
+/* Menu burger : caché sur ordinateur */
+.menu-burger {
     display: none;
 }
 
 
 /* ========== 5. BANNIÈRE ========== */
 
-.hero {
+/* Photo avec un dégradé vert/bleu par-dessus */
+.banniere {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     height: 450px;
     text-align: center;
-    background:
-        linear-gradient(94deg, rgba(68, 221, 138, .8) 3.11%, rgba(21, 183, 226, .8) 98.45%),
-        url("../assets/images/bg-header.jpg") center 69% / cover no-repeat;
+    background-image:
+        linear-gradient(94deg, rgba(68, 221, 138, 0.8), rgba(21, 183, 226, 0.8)),
+        url("../assets/images/bg-header.jpg");
+    background-size: cover;
+    background-position: center 70%;
 }
 
-.hero h1 {
+/* Titre "Klivio, l'allié de votre progression" */
+.banniere h1 {
     font-size: 48px;
     font-weight: 800;
-    line-height: 59px;
-    letter-spacing: -0.72px;
+    line-height: 60px;
     text-transform: uppercase;
 }
 
-.hero p {
+/* Slogan */
+.banniere p {
     margin-top: 8px;
-    color: #000;
+    color: black;
     font-size: 20px;
     font-weight: 500;
-    line-height: 24px;
-    letter-spacing: -0.3px;
     text-transform: uppercase;
 }
 
-.hero .btn {
+/* Bouton "En savoir plus" */
+.banniere .bouton {
     margin-top: 22px;
 }
 
 
-/* ========== 6. FORMATIONS (populaires + récentes) ========== */
+/* ========== 6. FORMATIONS ========== */
 
-.courses {
-    padding: 28px 0 51px;
+.formations {
+    padding: 30px 0 50px;
 }
 
-.courses.dark {
-    background: var(--navy);
-    color: #fff;
+/* Section "Formations récentes" */
+.fond-sombre {
+    background-color: var(--bleu-fonce);
+    color: white;
 }
 
-.courses h2 {
-    margin-bottom: 36px;
+/* Titre de la section */
+.formations h2 {
+    margin-bottom: 35px;
     font-size: 36px;
     font-weight: 800;
     line-height: 72px;
-    letter-spacing: -0.54px;
 }
 
-/* 4 cartes de 20.6% de large, avec les écarts de la maquette */
-.grid {
-    display: flex;
+/* Les 4 cartes */
+.cartes {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 75px;
 }
 
-.card {
-    width: 20.6%;
-}
-
-.card:nth-child(2) {
-    margin-left: 6.2%;
-}
-
-.card:nth-child(3) {
-    margin-left: 5.1%;
-}
-
-.card:nth-child(4) {
-    margin-left: 6.1%;
-}
-
-.card-img {
+/* Image de la carte */
+.carte-image {
     position: relative;
     height: 206px;
-    background: var(--green);
 }
 
-.card-img img {
+.carte-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-/* Pastille de prix posée sur le bas de l'image */
-.price {
+/* Pastille du prix posée sur le bas de l'image */
+.prix {
     position: absolute;
     right: 11px;
-    bottom: -15.6px;
+    bottom: -16px;
     display: flex;
     align-items: center;
     gap: 8px;
     width: 120px;
-    height: 31.6px;
+    height: 32px;
     padding-left: 11px;
-    border-radius: 93px;
-    background: var(--navy);
-    color: #fff;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, .25);
+    border-radius: 50px;
+    background-color: var(--bleu-fonce);
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
 }
 
-.dark .price {
-    background: #fff;
-    color: var(--navy);
+/* Pastille blanche sur fond sombre */
+.fond-sombre .prix {
+    background-color: white;
+    color: var(--bleu-fonce);
 }
 
-.price strong {
+/* Nouveau prix */
+.prix strong {
     font-size: 20px;
-    letter-spacing: -0.3px;
 }
 
-.price del {
+/* Ancien prix barré */
+.prix del {
     font-size: 10px;
-    letter-spacing: -0.15px;
 }
 
-/* Tout le texte de la carte est décalé de 14px */
-.card> :not(.card-img) {
+/* Textes de la carte décalés vers la droite */
+.carte h3,
+.carte p,
+.carte .etoiles {
     margin-left: 14px;
 }
 
-.card h3 {
-    margin-top: 23px;
+/* Nom de la formation */
+.carte h3 {
+    margin-top: 24px;
     font-size: 24px;
     line-height: 30px;
-    letter-spacing: -0.36px;
-    white-space: nowrap;
 }
 
-.by {
+/* Nom du formateur */
+.auteur {
     margin-top: 8px;
     line-height: 20px;
-    white-space: nowrap;
 }
 
-.card .stars {
-    margin-top: 9px;
+.carte .etoiles {
+    margin-top: 10px;
 }
 
-.desc {
+/* Petite description */
+.description {
     max-width: 280px;
-    margin-top: 9px;
-    line-height: 19px;
-}
-
-.more {
-    margin: 43px auto 0;
+    margin-top: 10px;
+    line-height: 20px;
 }
 
 
 /* ========== 7. AVIS CLIENTS ========== */
 
-.reviews {
-    padding: 58px 0 131px;
+.avis {
+    padding: 60px 0 130px;
 }
 
-.reviews .container {
-    padding: 0 152px 0 150px;
+.avis .conteneur {
+    padding: 0 150px;
 }
 
-.reviews .title {
-    margin-bottom: 66px;
+.avis .titre {
+    margin-bottom: 65px;
     text-align: center;
 }
 
-.reviews-grid {
+/* Les 2 avis côte à côte */
+.liste-avis {
     display: grid;
-    grid-template-columns: 689fr 665fr;
+    grid-template-columns: 1fr 1fr;
     gap: 24px;
 }
 
-.avatar {
-    width: 139px;
-    height: 139px;
+/* Photo ronde */
+.photo-avis {
     border-radius: 50%;
-    object-fit: cover;
 }
 
-.review-text {
-    padding-left: 3px;
-}
-
-.reviews article:nth-child(2) .review-text {
-    padding-left: 9px;
-}
-
-.reviews h3 {
-    margin-top: 1px;
+/* Prénom */
+.avis h3 {
     font-size: 24px;
     line-height: 36px;
-    letter-spacing: -0.36px;
 }
 
-.reviews .stars {
-    margin-top: 7px;
+.avis .etoiles {
+    margin-top: 8px;
 }
 
-.reviews p {
-    margin-top: 14px;
-    color: rgba(0, 0, 0, .8);
+/* Texte de l'avis */
+.avis p {
+    margin-top: 12px;
+    color: rgba(0, 0, 0, 0.8);
     line-height: 30px;
-    letter-spacing: -0.24px;
-}
-
-.reviews article:nth-child(2) .stars {
-    margin-top: 10px;
-}
-
-.reviews article:nth-child(2) p {
-    margin-top: 11px;
 }
 
 
-/* ========== 8. AVANTAGES + CRÉATEURS (image + texte côte à côte) ========== */
+/* ========== 8. AVANTAGES ET CRÉATEURS ========== */
 
-.split {
-    min-height: 641px;
-    padding-top: 76px;
+.deux-colonnes {
+    min-height: 640px;
+    padding-top: 75px;
 }
 
-.advantages {
-    background: var(--grey);
+.avantages {
+    background-color: var(--gris);
 }
 
-.creators {
-    background: var(--green);
-    padding-top: 71px;
+.createurs {
+    background-color: var(--vert);
 }
 
-/* Grille : titre + liste dans une colonne, image dans l'autre */
-.split .container {
+/* 2 colonnes et 2 lignes : titre + liste d'un côté, image de l'autre */
+.deux-colonnes .conteneur {
     display: grid;
+    grid-template-columns: 1fr 1fr;
     grid-template-rows: auto 1fr;
-    align-items: start;
+    column-gap: 70px;
 }
 
-.advantages .container {
-    grid-template-columns: 1fr 727px;
-    column-gap: 64px;
-    padding: 0 103px 0 99px;
-}
-
-.creators .container {
-    grid-template-columns: 729px 1fr;
-    column-gap: 82px;
-    padding: 0 84px 0 102px;
-}
-
-/* L'image occupe les 2 lignes de la grille */
-.split img {
+/* L'image prend les 2 lignes */
+.deux-colonnes img {
+    width: 100%;
     grid-row: 1 / 3;
-    object-fit: cover;
 }
 
-.advantages img {
-    grid-column: 2;
-    width: 727px;
-    height: 472px;
-}
-
-.creators img {
+/* Avantages : texte à gauche, image à droite */
+.avantages .titre,
+.avantages ul {
     grid-column: 1;
-    width: 729px;
-    height: 487px;
-    margin-top: 5px;
 }
 
-.advantages .title {
-    margin: 3px 0 53px;
+.avantages img {
+    grid-column: 2;
 }
 
-.creators .title {
+.avantages .titre {
+    margin-bottom: 55px;
+}
+
+/* Créateurs : image à gauche, texte à droite */
+.createurs img {
+    grid-column: 1;
+}
+
+.createurs .titre,
+.createurs ul {
+    grid-column: 2;
+}
+
+.createurs .titre {
     margin-bottom: 32px;
     line-height: 54px;
 }
 
-/* Listes avec icône (sprite = une image contenant toutes les icônes) */
-.icons li {
+/* Une ligne de la liste */
+.liste-icones li {
     position: relative;
     min-height: 30px;
     margin-bottom: 18px;
+    padding-left: 64px;
+    color: rgba(0, 0, 0, 0.8);
     font-size: 24px;
     line-height: 28px;
-    letter-spacing: -0.36px;
-    color: rgba(0, 0, 0, .8);
 }
 
-.icons li::before {
+/* Icône devant chaque ligne (prise dans une image qui contient toutes les icônes) */
+.liste-icones li::before {
     content: "";
     position: absolute;
     top: 0;
@@ -495,642 +462,588 @@ header .buttons {
     background-repeat: no-repeat;
 }
 
-/* Icônes vertes */
-.green li {
-    padding-left: 64px;
-}
-
-.green li::before {
+/* Icônes vertes (Avantages) */
+.icones-vertes li::before {
     background-image: url("../assets/images/icones.png");
-    background-size: 30px 265px;
 }
 
-.green li:nth-child(1)::before {
-    background-position: 0 0;
-}
-
-.green li:nth-child(2)::before {
+.icones-vertes li:nth-child(2)::before {
     background-position: 0 -42px;
 }
 
-.green li:nth-child(3)::before {
+.icones-vertes li:nth-child(3)::before {
     background-position: 0 -88px;
 }
 
-.green li:nth-child(4)::before {
+.icones-vertes li:nth-child(4)::before {
     background-position: 0 -137px;
 }
 
-.green li:nth-child(5)::before {
+.icones-vertes li:nth-child(5)::before {
     background-position: 0 -186px;
 }
 
-.green li:nth-child(6)::before {
+.icones-vertes li:nth-child(6)::before {
     background-position: 0 -234px;
 }
 
-/* Icônes blanches */
-.white {
-    margin-left: -2px;
-}
-
-.white li {
-    max-width: 683px;
-    padding-left: 67px;
-}
-
-.white li::before {
+/* Icônes blanches (Créateurs) */
+.icones-blanches li::before {
     background-image: url("../assets/images/icones-blancs.png");
-    background-size: 30px 328px;
 }
 
-.white li:nth-child(1)::before {
-    background-position: 0 0;
-}
-
-.white li:nth-child(2)::before {
+.icones-blanches li:nth-child(2)::before {
     background-position: 0 -48px;
 }
 
-.white li:nth-child(3)::before {
+.icones-blanches li:nth-child(3)::before {
     background-position: 0 -95px;
 }
 
-.white li:nth-child(4)::before {
+.icones-blanches li:nth-child(4)::before {
     background-position: 0 -140px;
 }
 
-.white li:nth-child(5)::before {
+.icones-blanches li:nth-child(5)::before {
     background-position: 0 -299px;
 }
 
 
 /* ========== 9. À PROPOS ========== */
 
-/* Les 2 couleurs remplissent aussi les côtés sur grand écran */
-.about {
-    background: linear-gradient(90deg, var(--grey) 50%, var(--navy) 50%);
-}
-
-.about-inner {
+/* Texte à gauche, logo à droite */
+.a-propos {
     display: grid;
-    grid-template-columns: 850fr 830fr;
-    max-width: 1680px;
+    grid-template-columns: 1fr 1fr;
     min-height: 740px;
-    margin: 0 auto;
 }
 
-.about-text {
-    padding: 184px 61px 0 103px;
-    background: var(--grey);
+/* Partie texte (fond gris) */
+.a-propos-texte {
+    padding: 180px 60px 0 100px;
+    background-color: var(--gris);
 }
 
-.about .title {
-    margin-bottom: 41px;
+.a-propos .titre {
+    margin-bottom: 40px;
 }
 
-.about p {
+.a-propos p {
     margin-bottom: 18px;
     font-size: 18px;
     line-height: 28px;
-    letter-spacing: -0.27px;
 }
 
-.about-logo {
+/* Partie logo (fond bleu foncé) */
+.a-propos-logo {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--navy);
-}
-
-.about-logo img {
-    width: 430px;
+    background-color: var(--bleu-fonce);
 }
 
 
 /* ========== 10. CONTACT ========== */
 
 .contact {
-    padding: 59px 0 77px;
+    padding: 60px 0 75px;
 }
 
-.contact .container {
-    padding: 0 172px;
+.contact .conteneur {
+    padding: 0 170px;
 }
 
-.contact .title {
+.contact .titre {
     text-align: center;
 }
 
-/* Fine ligne verte sous le titre */
-.contact .title::after {
+/* Ligne verte sous le titre */
+.contact .titre::after {
     content: "";
     display: block;
     width: 350px;
     height: 1px;
-    margin: 39px auto 0;
-    background: rgba(68, 221, 138, .6);
+    margin: 40px auto 0;
+    background-color: rgba(68, 221, 138, 0.6);
 }
 
+/* Formulaire : Nom et Email côte à côte, le reste en dessous */
 .contact form {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 56px 138px;
+    gap: 55px 140px;
     margin-top: 55px;
 }
 
+/* Champs Nom, Email et Message */
 .contact input,
 .contact textarea {
-    border: 0;
-    background: var(--navy);
-    color: #fff;
-    font: 400 15px/24px "Montserrat", sans-serif;
-    letter-spacing: -0.225px;
+    border: none;
+    background-color: var(--bleu-fonce);
+    color: white;
+    font-size: 15px;
 }
 
 .contact input {
-    height: 45.3px;
+    height: 45px;
     padding: 0 17px;
 }
 
 .contact textarea {
-    grid-column: 1 / -1;
-    height: 194.64px;
+    grid-column: 1 / 3;
+    height: 195px;
     padding: 15px 17px;
     resize: none;
 }
 
-.contact ::placeholder {
-    color: #fff;
-    opacity: 1;
+.contact input::placeholder,
+.contact textarea::placeholder {
+    color: white;
 }
 
-.contact .btn {
-    grid-column: 1 / -1;
+/* Bouton Envoyer */
+.contact .bouton {
+    grid-column: 1 / 3;
     justify-self: center;
-    width: 351.56px;
-    height: 45.3px;
-    margin-top: -1px;
+    width: 350px;
+    height: 45px;
 }
 
 
 /* ========== 11. FOOTER ========== */
 
+/* Bande en dégradé en haut du footer */
 footer {
-    background: var(--navy);
-    color: #fff;
+    background-color: var(--bleu-fonce);
+    color: white;
     font-size: 15px;
     line-height: 24px;
-    letter-spacing: -0.225px;
     border-top: 18px solid;
-    border-image: linear-gradient(90deg, var(--green) 2.38%, #18a0fb) 1;
+    border-image: linear-gradient(90deg, #44dd8a, #18a0fb) 1;
 }
 
-footer .container {
-    padding: 0 102px 0 96px;
-}
-
+/* Titres "Mentions légales" et "Coordonnées" */
 footer h3 {
     margin-bottom: 16px;
     font-size: 15px;
 }
 
-footer a:not(.btn) {
-    display: block;
-}
-
-.footer-top {
+/* Logo, liens, coordonnées et boutons sur une ligne */
+.footer-haut {
     display: flex;
     align-items: flex-start;
     gap: 65px;
-    padding: 102px 0 29px;
+    padding: 100px 0 30px;
 }
 
-.footer-logo {
+.logo-footer {
     width: 243px;
-    margin: -11px 223px 0 0;
+    margin-right: 220px;
 }
 
-.legal {
-    width: 173px;
+/* CGU, CGV, FAQ, Contact */
+.liens-legaux {
+    width: 175px;
 }
 
-.infos li {
+.liens-legaux a {
+    display: block;
+}
+
+/* Adresse, téléphone, email avec leur icône */
+.coordonnees li {
     display: flex;
     align-items: flex-start;
     gap: 19px;
+    margin-bottom: 4px;
 }
 
-.infos li:nth-child(2) {
-    margin-bottom: 7px;
-}
-
-.infos img {
-    flex: none;
-    width: 24px;
-    height: 24px;
-}
-
-footer .buttons {
+/* Connexion + Inscription l'un sous l'autre */
+footer .boutons {
     flex-direction: column;
     gap: 12px;
     margin-left: auto;
 }
 
-.footer-bottom {
+/* Ligne du bas : © et réseaux sociaux */
+.footer-bas {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
-    padding: 24px 0 127px;
-    border-top: 2px solid var(--green);
+    padding: 24px 0 125px;
+    border-top: 2px solid var(--vert);
 }
 
-.social {
+.reseaux-sociaux {
     display: flex;
     align-items: center;
     margin-top: 14px;
 }
 
-.social span {
-    width: 96px;
-    text-align: right;
-}
-
-.social a {
-    width: 30px;
-    margin-left: 21px;
+/* Icônes Facebook, X, Instagram, LinkedIn */
+.reseaux-sociaux a {
+    margin-left: 20px;
     font-size: 30px;
-    line-height: 30px;
-    text-align: center;
-}
-
-.social a:first-of-type {
-    margin-left: 24px;
-}
-
-.social a:last-of-type {
-    margin-left: 15px;
 }
 
 
-/* =====================================================
-   12. MOBILE (maquette 393px)
-   ===================================================== */
+/* ========== 12. ÉCRANS MOYENS (moins de 1300px) ========== */
 
-@media (max-width: 768px) {
+@media (max-width: 1300px) {
 
-    .container {
-        padding: 0;
+    .conteneur,
+    .avis .conteneur,
+    .contact .conteneur {
+        padding: 0 50px;
     }
 
-    .title {
-        font-size: 30px;
+    .banniere {
+        padding: 0 30px;
     }
 
-
-    /* HEADER : logo + burger */
-
-    header .container {
-        padding: 0 18px 0 26px;
+    .lien-menu,
+    .recherche {
+        margin-left: 40px;
     }
 
-    .nav-link,
-    .search,
-    header .buttons {
+    /* 2 cartes par ligne */
+    .cartes {
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+    }
+
+    .deux-colonnes .conteneur {
+        column-gap: 40px;
+    }
+
+    .liste-icones li {
+        font-size: 20px;
+    }
+
+    .a-propos-texte {
+        padding: 100px 40px 60px 50px;
+    }
+
+    .a-propos-logo img {
+        width: 300px;
+    }
+
+    .contact form {
+        column-gap: 50px;
+    }
+
+    /* Les blocs du footer passent à la ligne si besoin */
+    .footer-haut {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .logo-footer {
+        margin-right: 0;
+    }
+}
+
+
+/* ========== 13. TABLETTE (moins de 1024px) : menu burger ========== */
+
+@media (max-width: 1024px) {
+
+    .lien-menu,
+    .recherche,
+    header .boutons {
         display: none;
     }
 
-    .menu {
+    .menu-burger {
         display: block;
         margin-left: auto;
     }
 
-    /* Zone cliquable du burger, image centrée */
-    .menu summary {
+    /* Icône burger */
+    .menu-burger summary {
         display: block;
         width: 56px;
         height: 56px;
         list-style: none;
         cursor: pointer;
-        background: url("../assets/images/burger.png") center / 18px 12px no-repeat;
+        background-image: url("../assets/images/burger.png");
+        background-repeat: no-repeat;
+        background-position: center;
     }
 
-    .menu summary::-webkit-details-marker {
+    /* Cache le petit triangle sur Safari */
+    .menu-burger summary::-webkit-details-marker {
         display: none;
     }
 
-    .menu div {
+    /* Menu qui s'ouvre sous le burger */
+    .menu-burger div {
         position: absolute;
         top: 66px;
-        right: 18px;
+        right: 20px;
         z-index: 10;
         width: 190px;
         padding: 8px 0;
         border-radius: 6px;
-        background: var(--navy);
-        box-shadow: 0 8px 20px rgba(0, 0, 0, .3);
+        background-color: var(--bleu-fonce);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
     }
 
-    .menu a {
+    /* Liens du menu burger */
+    .menu-burger a {
         display: block;
         padding: 12px 16px;
     }
+}
 
 
-    /* BANNIÈRE */
+/* ========== 14. MOBILE (moins de 768px) ========== */
 
-    .hero {
+@media (max-width: 768px) {
+
+    .conteneur,
+    .avis .conteneur,
+    .contact .conteneur {
+        padding: 0;
+    }
+
+    .titre {
+        font-size: 30px;
+    }
+
+    /* Header */
+    header .conteneur {
+        padding: 0 20px;
+    }
+
+    /* Bannière avec la photo mobile */
+    .banniere {
         justify-content: flex-start;
         height: 362px;
         padding: 42px 35px 0;
-        background:
-            linear-gradient(94deg, rgba(68, 221, 138, .8) 3.11%, rgba(21, 183, 226, .8) 98.45%),
-            url("../assets/images/mobile.jpeg") center / cover no-repeat;
+        background-image:
+            linear-gradient(94deg, rgba(68, 221, 138, 0.8), rgba(21, 183, 226, 0.8)),
+            url("../assets/images/mobile.jpeg");
+        background-position: center;
     }
 
-    .hero h1 {
+    .banniere h1 {
         font-size: 32px;
         line-height: 39px;
-        letter-spacing: -0.48px;
     }
 
-    .hero p {
+    .banniere p {
         margin-top: 28px;
     }
 
-    .hero .btn {
-        margin-top: 29px;
+    .banniere .bouton {
+        margin-top: 30px;
     }
 
-
-    /* FORMATIONS : une colonne de cartes */
-
-    .courses {
+    /* Formations : une carte par ligne */
+    .formations {
         padding: 18px 0 45px;
     }
 
-    .courses.dark {
-        padding: 30px 0 54px;
+    .fond-sombre {
+        padding: 30px 0 55px;
     }
 
-    .courses h2 {
+    .formations h2 {
         margin-bottom: 38px;
         padding: 0 40px;
         font-size: 30px;
         line-height: 40px;
-        letter-spacing: -0.45px;
         text-align: center;
     }
 
-    .grid {
-        flex-direction: column;
-        align-items: center;
-        gap: 46px;
+    .cartes {
+        grid-template-columns: 310px;
+        justify-content: center;
+        gap: 50px;
     }
 
-    .dark .grid {
-        gap: 56px;
-    }
-
-    .card {
-        width: 305px;
-    }
-
-    .card:nth-child(n) {
-        margin-left: 0;
-    }
-
-    .more {
-        margin-top: 43px;
-    }
-
-    .dark .more {
+    .fond-sombre .bouton-voir-plus {
         margin-top: 68px;
     }
 
-
-    /* AVIS CLIENTS */
-
-    .reviews {
+    /* Avis : l'un sous l'autre, centrés */
+    .avis {
         padding: 24px 0 20px;
     }
 
-    .reviews .container {
-        padding: 0;
-    }
-
-    .reviews .title {
+    .avis .titre {
         margin-bottom: 30px;
     }
 
-    .reviews-grid {
+    .liste-avis {
         grid-template-columns: 1fr;
         gap: 42px;
     }
 
-    .avatar {
+    .photo-avis {
         margin: 0 auto;
     }
 
-    .review-text,
-    .reviews article:nth-child(2) .review-text {
-        padding-left: 0;
-    }
-
-    .reviews h3 {
+    .avis h3 {
         text-align: center;
     }
 
-    .reviews .stars {
+    .avis .etoiles {
         margin: 6px auto 0;
     }
 
-    .reviews p {
-        margin: 13px 17px 0 30px;
+    .avis p {
+        margin: 12px 20px 0 30px;
     }
 
-    .reviews article:nth-child(2) .stars {
-        margin-top: 10px;
-    }
-
-    .reviews article:nth-child(2) p {
-        margin-top: 9px;
-    }
-
-
-    /* AVANTAGES + CRÉATEURS : tout en colonne */
-
-    .split {
+    /* Avantages et Créateurs : tout sur une colonne */
+    .deux-colonnes {
         min-height: 0;
     }
 
-    .split .container {
+    .deux-colonnes .conteneur {
         grid-template-columns: 1fr;
-        grid-template-rows: none;
-        padding: 0;
     }
 
-    .split img {
+    .deux-colonnes .titre,
+    .deux-colonnes ul,
+    .deux-colonnes img {
         grid-column: auto;
         grid-row: auto;
     }
 
-    .split .title {
+    .deux-colonnes .titre {
         padding: 0 40px;
         text-align: center;
     }
 
-    .icons li {
-        font-size: 20px;
-        letter-spacing: -0.3px;
+    .deux-colonnes img {
+        width: 325px;
+        height: 244px;
+        margin: 0 auto;
+        object-fit: cover;
     }
 
-    .advantages {
-        padding: 15px 0 38px;
-    }
-
-    .advantages .title {
-        margin: 0 0 11px;
-        line-height: 54px;
-    }
-
-    .green {
-        margin: 0 19px 0 30px;
-    }
-
-    .green li {
+    .liste-icones li {
         padding-left: 45px;
     }
 
-    .advantages img {
-        width: 327px;
-        height: 244px;
-        margin: 0 auto;
+    .avantages {
+        padding: 15px 0 38px;
     }
 
-    .creators {
+    .avantages .titre {
+        margin-bottom: 11px;
+        line-height: 54px;
+    }
+
+    .icones-vertes {
+        margin: 0 20px 0 30px;
+    }
+
+    .createurs {
         padding: 24px 0 16px;
     }
 
-    .creators .title {
+    .createurs .titre {
         margin-bottom: 22px;
         line-height: 36px;
     }
 
-    .creators img {
-        width: 324px;
-        height: 243px;
-        margin: 0 auto;
-    }
-
-    .white {
+    .icones-blanches {
         margin: 20px 20px 0 30px;
     }
 
-    .desktop-only {
+    /* "avec Klivio" caché sur mobile */
+    .cache-mobile {
         display: none;
     }
 
-
-    /* À PROPOS */
-
-    .about {
-        background: none;
-    }
-
-    .about-inner {
+    /* À propos : texte au-dessus du logo */
+    .a-propos {
         grid-template-columns: 1fr;
         min-height: 0;
     }
 
-    .about-text {
+    .a-propos-texte {
         padding: 30px 18px 10px;
     }
 
-    .about .title {
-        max-width: 328px;
+    .a-propos .titre {
+        max-width: 330px;
         margin-bottom: 21px;
         text-align: center;
     }
 
-    .about-logo {
+    .a-propos-logo {
         height: 370px;
     }
 
-    .about-logo img {
+    .a-propos-logo img {
         width: 214px;
     }
 
-
-    /* CONTACT */
-
+    /* Contact : tout sur une colonne */
     .contact {
         padding: 25px 0 38px;
     }
 
-    .contact .container {
-        padding: 0;
-    }
-
-    .contact .title {
+    .contact .titre {
         padding: 0 20px;
     }
 
-    .contact .title::after {
+    .contact .titre::after {
         display: none;
     }
 
     .contact form {
         grid-template-columns: 1fr;
         gap: 21px;
-        margin: 35px 22px 0 15px;
+        margin: 35px 20px 0 15px;
+    }
+
+    .contact textarea,
+    .contact .bouton {
+        grid-column: auto;
     }
 
     .contact textarea {
         height: 185px;
     }
 
-    .contact .btn {
-        justify-self: start;
-        width: 356px;
-        margin: 0 0 0 3px;
+    .contact .bouton {
+        width: 100%;
     }
 
-
-    /* FOOTER : logo + 2 colonnes centrées */
-
-    footer .container {
-        padding: 0;
-    }
-
-    .footer-top {
+    /* Footer : tout centré sur une colonne */
+    .footer-haut {
         flex-direction: column;
         align-items: center;
         gap: 0;
-        padding: 45px 0 46px;
+        padding: 45px 0;
         text-align: center;
     }
 
-    .footer-logo {
-        margin: 0 0 43px;
+    .logo-footer {
+        margin-bottom: 43px;
     }
 
-    .legal {
+    .liens-legaux {
         width: auto;
         margin-bottom: 29px;
     }
 
-    .infos {
-        padding-right: 12px;
+    .coordonnees {
         text-align: left;
     }
 
-    .infos li {
-        gap: 16px;
+    footer .boutons {
+        display: none;
     }
 
-    footer .buttons,
-    .footer-bottom {
-        display: none;
+    .footer-bas {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0 30px;
     }
 }

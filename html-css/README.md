@@ -2,9 +2,9 @@
 
 ## Présentation
 
-Cette version de Klivio correspond à l'intégration de la maquette avec les technologies natives HTML5 et CSS3, sans framework CSS.
+Cette version reproduit la maquette de Klivio avec du HTML5 et du CSS3 natifs, sans framework.
 
-L'objectif est de reproduire fidèlement la structure et l'apparence de la maquette tout en proposant une interface adaptée aux différents formats d'écran.
+L'objectif est de respecter fidèlement la maquette sur ordinateur et sur mobile, avec un code clair et facile à maintenir.
 
 ## Démonstration
 
@@ -16,24 +16,9 @@ https://charafattou86-hue.github.io/Klivio/html-css/
 - CSS3
 - Flexbox
 - CSS Grid
-- Media Queries
+- Media queries
 - Google Fonts : Montserrat
 - Font Awesome
-
-## Structure de la page
-
-La page d'accueil est organisée autour des sections suivantes :
-
-1. Header et navigation.
-2. Section Hero.
-3. Formations populaires.
-4. Formations récentes.
-5. Avis clients.
-6. Avantages de Klivio.
-7. Création de formations.
-8. Présentation de la plateforme.
-9. Contact.
-10. Footer.
 
 ## Organisation des fichiers
 
@@ -45,46 +30,56 @@ html-css/
 └── README.md
 ```
 
-Les ressources graphiques et les images sont stockées dans le dossier commun :
+Les images sont dans le dossier commun `../assets/images/`.
 
-```text
-../assets/images/
-```
+## Organisation du CSS
 
-## Lancement du projet
+Le fichier `style.css` est découpé en sections numérotées :
 
-Aucune installation particulière n'est nécessaire.
+1. Base (variables de couleurs, réglages généraux)
+2. Accessibilité
+3. Boutons
+4. Header
+5. Bannière
+6. Formations
+7. Avis clients
+8. Avantages et créateurs
+9. À propos
+10. Contact
+11. Footer
+12. Écrans moyens (moins de 1300px)
+13. Tablette (moins de 1024px) : menu burger
+14. Mobile (moins de 768px)
 
-Il suffit d'ouvrir le fichier `index.html` dans un navigateur pour consulter la page.
+## Choix techniques
 
-## Travail réalisé
+- **Variables CSS** : les couleurs de la maquette (`--bleu-fonce`, `--vert`, `--gris`) sont définies une seule fois dans `:root`.
+- **Noms de classes en français** et explicites (`.banniere`, `.carte`, `.prix`, `.footer-haut`…) pour se repérer facilement entre le HTML et le CSS.
+- **Flexbox** pour aligner les éléments sur une ligne : header, boutons, footer.
+- **CSS Grid** pour les mises en page en colonnes : cartes de formation, avis, sections Avantages et Créateurs, À propos, formulaire.
+- **Sections Avantages et Créateurs** : une grille de 2 colonnes et 2 lignes permet de placer l'image à côté du texte sur ordinateur, puis entre le titre et la liste sur mobile, sans changer le HTML.
+- **Icônes des listes** : toutes les icônes sont dans une seule image (un sprite). Chaque icône est affichée avec `::before` et `background-position`.
+- **Menu burger** : réalisé avec les balises `<details>` et `<summary>`, qui permettent d'ouvrir et fermer le menu sans JavaScript.
 
-Cette version m'a permis de mettre en pratique :
+## Responsive
 
-- La structuration d'une page avec HTML5.
-- L'utilisation de balises sémantiques.
-- La mise en forme avec CSS3.
-- La gestion des espacements et des alignements.
-- L'utilisation de Flexbox et CSS Grid.
-- L'intégration d'images et d'icônes.
-- L'adaptation de la mise en page aux écrans mobiles avec les Media Queries.
+- **Plus de 1300px** : mise en page de la maquette desktop
+- **Moins de 1300px** : marges réduites, 2 cartes de formation par ligne
+- **Moins de 1024px** : menu burger à la place de la navigation
+- **Moins de 768px** : mise en page de la maquette mobile, tout sur une colonne
+
+## Accessibilité
+
+- Balises sémantiques et titres hiérarchisés
+- Texte alternatif sur les images
+- `aria-label` sur les éléments sans texte visible (recherche, menu burger, réseaux sociaux, champs du formulaire)
+- Contour vert visible lors de la navigation au clavier
 
 ## Vérifications
 
-Les points à vérifier avant la livraison sont notamment :
-
-- La validité du HTML avec le validateur W3C.
-- La cohérence de l'affichage sur desktop et mobile.
-- Le bon chargement des images, polices et icônes.
-- L'accessibilité des éléments de navigation et des contenus.
-
-## Ressources
-
-- [MDN — HTML](https://developer.mozilla.org/fr/docs/Web/HTML)
-- [MDN — CSS](https://developer.mozilla.org/fr/docs/Web/CSS)
-- [Validateur W3C](https://validator.w3.org/)
-- [Font Awesome](https://fontawesome.com/)
-- [Google Fonts](https://fonts.google.com/)
+- HTML et CSS validés avec le validateur W3C
+- Affichage testé de 320px à 1680px de large
+- Images, polices et icônes chargées correctement
 
 ---
 

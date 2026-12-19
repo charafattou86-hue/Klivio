@@ -2,38 +2,28 @@
 
 ## Présentation
 
-Cette version de Klivio reprend la structure et le contenu de la version HTML / CSS, avec une intégration réalisée à l'aide de Tailwind CSS.
-
-L'objectif est de découvrir et d'utiliser un framework CSS utilitaire tout en conservant une interface responsive et cohérente avec l'identité visuelle du projet.
+Cette version reprend exactement la même structure HTML et le même contenu que la version HTML / CSS, mais avec Tailwind CSS et une direction artistique différente.
 
 ## Démonstration
 
 https://charafattou86-hue.github.io/Klivio/tailwind/
+
+## Direction artistique
+
+Pour cette version, j'ai choisi une ambiance plus élégante, avec des tons chauds :
+- **Brun foncé** (`navy` : #302B26) pour le header, les sections sombres et le footer
+- **Doré** (`gold` : #B99A65) pour les boutons, les accents et la section Créateurs
+- **Crème** (`cream` : #F4F0E8) pour les fonds clairs
+- Un logo et des icônes dorés, et des visuels sombres pour les cartes de formation
 
 ## Technologies utilisées
 
 - HTML5
 - Tailwind CSS v4
 - Tailwind CLI
-- CSS personnalisé
-- Flexbox et CSS Grid
+- CSS personnalisé dans `input.css`
 - Google Fonts : Montserrat
 - Font Awesome
-
-## Structure de la page
-
-Cette version reprend les mêmes grandes sections que la version HTML / CSS :
-
-1. Header et navigation.
-2. Section Hero.
-3. Formations populaires.
-4. Formations récentes.
-5. Avis clients.
-6. Avantages de Klivio.
-7. Création de formations.
-8. Présentation de la plateforme.
-9. Contact.
-10. Footer.
 
 ## Organisation des fichiers
 
@@ -41,23 +31,49 @@ Cette version reprend les mêmes grandes sections que la version HTML / CSS :
 tailwind/
 │
 ├── index.html
-├── input.css
-├── style.css
+├── input.css     (configuration et CSS personnalisé)
+├── style.css     (CSS généré par Tailwind, utilisé par la page)
 └── README.md
 ```
 
-Les images et ressources graphiques sont stockées dans le dossier commun :
+Les images sont dans le dossier commun `../assets/images/`.
 
-```text
-../assets/images/
-```
+## Configuration de Tailwind
+
+Le projet utilise **Tailwind CSS v4**. Dans cette version, il n'y a plus de fichier `tailwind.config.js` : la configuration se fait directement dans `input.css`, avec le bloc `@theme`.
+
+C'est là que sont définies :
+- la police du site (Montserrat) ;
+- les couleurs personnalisées : `navy`, `gold` et `cream`.
+
+Ces couleurs s'utilisent ensuite dans les classes, par exemple `bg-navy`, `text-gold` ou `bg-cream`.
+
+## Organisation de `input.css`
+
+- **`@theme`** : les couleurs et la police
+- **`@layer base`** : les réglages généraux (espacement des lettres, contour au clavier)
+- **`@layer components`** : le CSS en plus, seulement quand les classes Tailwind auraient été illisibles :
+  - la bannière (dégradé + photo différente sur mobile) ;
+  - la bande en dégradé en haut du footer ;
+  - les listes avec icônes, regroupées avec `@apply` pour éviter de répéter les mêmes classes sur chaque ligne.
+
+## Utilisation des classes Tailwind
+
+- Dans Tailwind, **1 unité = 4px** : `mt-6` = 24px, `px-24` = 96px, `h-52` = 208px.
+- Les valeurs entre crochets servent pour les mesures exactes de la maquette : `w-[130px]`, `h-[450px]`, `text-[15px]`.
+
+## Responsive
+
+- **Sans préfixe** : ordinateur
+- **`max-xl:`** (moins de 1280px) : menu burger, 2 cartes de formation par ligne
+- **`max-md:`** (moins de 768px) : mobile, tout sur une colonne
 
 ## Installation
 
-Depuis la racine du projet, installer Tailwind CSS et son interface en ligne de commande :
+Depuis la racine du projet :
 
 ```bash
-npm install tailwindcss @tailwindcss/cli
+npm install
 ```
 
 ## Compilation du CSS
@@ -68,48 +84,20 @@ Depuis la racine du projet :
 npx @tailwindcss/cli -i ./tailwind/input.css -o ./tailwind/style.css
 ```
 
-Pour lancer le mode surveillance pendant le développement :
+Pour recompiler automatiquement pendant le développement :
 
 ```bash
 npx @tailwindcss/cli -i ./tailwind/input.css -o ./tailwind/style.css --watch
 ```
 
-Le fichier `input.css` contient les directives et personnalisations Tailwind.
-
-Le fichier `style.css` correspond au CSS compilé utilisé par la page HTML.
-
-**Important :** GitHub Pages ne compile pas Tailwind CSS. Le fichier `style.css` généré doit donc être présent et à jour dans le dépôt GitHub pour que le site fonctionne correctement après son déploiement.
-
-## Travail réalisé
-
-Cette version m'a permis de travailler sur :
-
-- La découverte et l'utilisation de Tailwind CSS.
-- L'utilisation des classes utilitaires.
-- La personnalisation du thème et des couleurs.
-- La gestion des espacements, dimensions et alignements.
-- La création d'interfaces responsive.
-- La réutilisation de styles.
-- La compilation du CSS avec Tailwind CLI.
-- La gestion des ressources graphiques et des chemins relatifs.
+**Important :** GitHub Pages ne compile pas Tailwind CSS. Il faut donc recompiler avant chaque commit pour que `style.css` soit à jour dans le dépôt.
 
 ## Vérifications
 
-Les points à contrôler avant la livraison sont :
-
-- Le bon fonctionnement de la compilation Tailwind.
-- La présence du fichier CSS compilé.
-- L'affichage correct sur desktop et mobile.
-- Le chargement des images, polices et icônes.
-- La cohérence du contenu avec la version HTML / CSS.
-- La validité du HTML et l'accessibilité de la page.
-
-## Documentation
-
-- [Documentation officielle Tailwind CSS](https://tailwindcss.com/docs)
-- [Documentation HTML — MDN](https://developer.mozilla.org/fr/docs/Web/HTML)
-- [Documentation CSS — MDN](https://developer.mozilla.org/fr/docs/Web/CSS)
-- [Validateur HTML W3C](https://validator.w3.org/)
+- HTML validé avec le validateur W3C
+- Même structure HTML que la version HTML / CSS
+- Affichage testé de 320px à 1680px de large
+- Images, polices et icônes chargées correctement
 
 ---
 

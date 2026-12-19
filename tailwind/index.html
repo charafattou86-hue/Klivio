@@ -7,7 +7,6 @@
     <title>Klivio - Formations en ligne en développement personnel</title>
     <meta name="description"
         content="Klivio, la plateforme de formations en ligne sur le développement personnel : gérer son stress, parler en public, mieux communiquer. Créez aussi vos propres formations.">
-
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -15,50 +14,38 @@
     <link rel="icon" type="image/png" href="../favicon-tailwind.png">
 </head>
 
-<body class="font-sans text-base text-navy">
+<body class="font-sans text-navy">
 
     <!-- HEADER -->
     <header class="h-20 bg-navy text-white">
-        <div
-            class="relative mx-auto flex h-full max-w-[1680px] items-center pr-[101px] pl-[97px] max-md:pr-[18px] max-md:pl-[26px]">
-
-            <a href="#accueil">
-                <img class="h-[31px]" src="../assets/images/klivio-logo-dore.png" alt="Klivio">
-            </a>
+        <div class="relative mx-auto flex h-full max-w-[1680px] items-center px-24 max-xl:px-12 max-md:px-5">
+            <a href="#accueil"><img class="h-8 max-w-none" src="../assets/images/klivio-logo-dore.png" alt="Klivio"></a>
 
             <nav aria-label="Navigation principale">
-                <a class="ml-[167px] text-[15px] font-medium tracking-[-0.225px] max-md:hidden" href="#populaires">Les
-                    formations</a>
+                <a class="ml-40 text-[15px] font-medium max-xl:hidden" href="#populaires">Les formations</a>
             </nav>
 
             <form
-                class="ml-[142px] flex h-[42px] min-w-0 flex-[0_1_479px] items-center rounded-md border border-white focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-gold max-md:hidden">
-
-                <input type="search" placeholder="Rechercher" aria-label="Rechercher"
-                    class="min-w-0 flex-1 bg-transparent pl-[19px] text-[15px] font-medium tracking-[-0.225px] text-white outline-0 placeholder:text-white">
-
-                <button type="submit" aria-label="Rechercher" class="mr-[11px] cursor-pointer">
-                    <img src="../assets/images/loupe.png" alt="" class="w-5">
-                </button>
+                class="ml-36 flex h-10 max-w-[480px] flex-1 items-center rounded-md border border-white max-xl:hidden">
+                <input class="flex-1 bg-transparent pl-5 text-[15px] font-medium text-white placeholder:text-white"
+                    type="search" placeholder="Rechercher" aria-label="Rechercher">
+                <button class="mr-3 cursor-pointer" type="submit" aria-label="Rechercher"><img class="w-5"
+                        src="../assets/images/loupe.png" alt=""></button>
             </form>
 
-            <div class="ml-auto flex gap-[19px] max-md:hidden">
-                <a class="flex h-10 w-[130px] items-center justify-center rounded-md bg-white text-[15px] font-medium tracking-[-0.225px] text-navy"
+            <div class="ml-auto flex gap-5 max-xl:hidden">
+                <a class="flex h-10 w-[130px] items-center justify-center rounded-md bg-white text-[15px] font-medium text-navy"
                     href="#">Connexion</a>
-
-                <a class="flex h-10 w-[130px] items-center justify-center rounded-md bg-gold text-[15px] font-medium tracking-[-0.225px] text-navy"
+                <a class="flex h-10 w-[130px] items-center justify-center rounded-md bg-gold text-[15px] font-medium text-navy"
                     href="#">Inscription</a>
             </div>
 
-            <!-- Menu burger (visible seulement sur mobile) -->
-            <details class="ml-auto hidden max-md:block">
-                <summary aria-label="Menu"
-                    class="block size-14 cursor-pointer list-none bg-[url(../assets/images/burger.png)] bg-[length:18px_12px] bg-center bg-no-repeat [&::-webkit-details-marker]:hidden">
-                </summary>
-
-                <div
-                    class="absolute top-[66px] right-[18px] z-10 w-[190px] rounded-md bg-navy py-2 shadow-[0_8px_20px_rgba(0,0,0,.3)]">
-
+            <!-- Menu burger (visible seulement sur tablette et mobile) -->
+            <details class="ml-auto hidden max-xl:block">
+                <summary
+                    class="block size-14 cursor-pointer list-none bg-[url(../assets/images/burger.png)] bg-center bg-no-repeat"
+                    aria-label="Menu"></summary>
+                <div class="absolute top-16 right-5 z-10 w-48 rounded-md bg-navy py-2 shadow-xl">
                     <a class="block px-4 py-3" href="#populaires">Les formations</a>
                     <a class="block px-4 py-3" href="#">Connexion</a>
                     <a class="block px-4 py-3" href="#">Inscription</a>
@@ -71,517 +58,255 @@
 
         <!-- BANNIÈRE -->
         <section
-            class="flex h-[450px] flex-col items-center justify-center bg-[linear-gradient(94deg,rgba(201,164,92,.8)_3.11%,rgba(234,217,176,.8)_98.45%),url(../assets/images/bg-header.jpg)] bg-cover bg-[position:center_69%] bg-no-repeat text-center max-md:h-[362px] max-md:justify-start max-md:bg-[linear-gradient(94deg,rgba(201,164,92,.8)_3.11%,rgba(234,217,176,.8)_98.45%),url(../assets/images/mobile.jpeg)] max-md:bg-center max-md:px-[35px] max-md:pt-[42px]">
-
-            <h1
-                class="text-[48px] leading-[59px] font-extrabold tracking-[-0.72px] uppercase max-md:text-[32px] max-md:leading-[39px] max-md:tracking-[-0.48px]">
-                Klivio, l’allié de votre progression
-            </h1>
-
-            <p class="mt-2 text-xl leading-6 font-medium tracking-[-0.3px] text-black uppercase max-md:mt-7">
-                Les meilleures formations sur le développement personnel
-            </p>
-
-            <a class="mt-[22px] flex h-10 w-[130px] items-center justify-center rounded-md bg-white text-[15px] font-medium tracking-[-0.225px] text-navy max-md:mt-[29px]"
+            class="banniere flex h-[450px] flex-col items-center justify-center px-8 text-center max-md:h-[362px] max-md:justify-start max-md:pt-10">
+            <h1 class="text-5xl font-extrabold uppercase max-md:text-[32px] max-md:leading-10">Klivio, l’allié de votre
+                progression</h1>
+            <p class="mt-2 text-xl font-medium text-black uppercase max-md:mt-7">Les meilleures formations sur le
+                développement personnel</p>
+            <a class="mt-6 flex h-10 w-[130px] items-center justify-center rounded-md bg-white text-[15px] font-medium max-md:mt-8"
                 href="#populaires">En savoir plus</a>
         </section>
 
         <!-- FORMATIONS POPULAIRES -->
-        <section class="pt-7 pb-[51px] max-md:pt-[18px] max-md:pb-[45px]" id="populaires">
-            <div class="mx-auto max-w-[1680px] px-[100px] max-md:px-0">
-
-                <h2
-                    class="mb-9 text-[36px] leading-[72px] font-extrabold tracking-[-0.54px] max-md:mb-[38px] max-md:px-10 max-md:text-center max-md:text-[30px] max-md:leading-[40px] max-md:tracking-[-0.45px]">
-                    Les formations populaires
-                </h2>
-
-                <div class="flex max-md:flex-col max-md:items-center max-md:gap-[46px]">
-
-                    <article class="w-[20.6%] max-md:w-[305px]">
-                        <div class="relative h-[206px] bg-gold">
+        <section class="py-12 max-md:pt-5" id="populaires">
+            <div class="mx-auto max-w-[1680px] px-24 max-xl:px-12 max-md:px-10">
+                <h2 class="mb-12 text-4xl font-extrabold max-md:mb-10 max-md:text-center max-md:text-3xl">Les formations
+                    populaires</h2>
+                <div class="grid grid-cols-4 gap-20 max-xl:grid-cols-2 max-xl:gap-12 max-md:grid-cols-1">
+                    <article>
+                        <div class="relative h-52">
                             <img class="h-full w-full object-cover" src="../assets/images/Fond-noir.jpg" alt=""
                                 loading="lazy">
-
                             <span
-                                class="absolute right-[11px] -bottom-[15.6px] flex h-[31.6px] w-[120px] items-center gap-2 rounded-[93px] bg-navy pl-[11px] text-white shadow-[0_4px_8px_rgba(0,0,0,.25)]">
-                                <strong class="text-[20px] tracking-[-0.3px]">15,99 €</strong>
-                                <del class="text-[10px] tracking-[-0.15px]">60 €</del>
-                            </span>
+                                class="absolute right-3 -bottom-4 flex h-8 w-[120px] items-center gap-2 rounded-full bg-navy pl-3 text-white shadow-md"><strong
+                                    class="text-xl">15,99 €</strong><del class="text-[10px]">60 €</del></span>
                         </div>
-
-                        <h3
-                            class="mt-[23px] ml-[14px] text-[24px] leading-[30px] font-bold tracking-[-0.36px] whitespace-nowrap">
-                            Parler en public
-                        </h3>
-
-                        <p class="mt-2 ml-[14px] leading-5 whitespace-nowrap">
-                            Sonia Lefèvre | Coach prise de parole
-                        </p>
-
-                        <img class="mt-[9px] ml-[14px] w-[116px]" src="../assets/images/etoile5.png"
-                            alt="5 étoiles sur 5">
-
-                        <p class="mt-[9px] ml-[14px] max-w-[280px] leading-[19px]">
-                            Gagnez en aisance et captez votre auditoire
-                        </p>
+                        <h3 class="mt-6 ml-3.5 text-2xl font-bold">Parler en public</h3>
+                        <p class="mt-2 ml-3.5">Sonia Lefèvre | Coach prise de parole</p>
+                        <img class="mt-2 ml-3.5" src="../assets/images/etoile5.png" alt="5 étoiles sur 5">
+                        <p class="mt-2 ml-3.5 max-w-[280px]">Gagnez en aisance et captez votre auditoire</p>
                     </article>
-
-                    <article class="ml-[6.2%] w-[20.6%] max-md:ml-0 max-md:w-[305px]">
-                        <div class="relative h-[206px] bg-gold">
+                    <article>
+                        <div class="relative h-52">
                             <img class="h-full w-full object-cover" src="../assets/images/Fond-noir.jpg" alt=""
                                 loading="lazy">
-
                             <span
-                                class="absolute right-[11px] -bottom-[15.6px] flex h-[31.6px] w-[120px] items-center gap-2 rounded-[93px] bg-navy pl-[11px] text-white shadow-[0_4px_8px_rgba(0,0,0,.25)]">
-                                <strong class="text-[20px] tracking-[-0.3px]">15,99 €</strong>
-                                <del class="text-[10px] tracking-[-0.15px]">60 €</del>
-                            </span>
+                                class="absolute right-3 -bottom-4 flex h-8 w-[120px] items-center gap-2 rounded-full bg-navy pl-3 text-white shadow-md"><strong
+                                    class="text-xl">15,99 €</strong><del class="text-[10px]">60 €</del></span>
                         </div>
-
-                        <h3
-                            class="mt-[23px] ml-[14px] text-[24px] leading-[30px] font-bold tracking-[-0.36px] whitespace-nowrap">
-                            Gérer le stress
-                        </h3>
-
-                        <p class="mt-2 ml-[14px] leading-5 whitespace-nowrap">
-                            Lucie Garnier | Formatrice
-                        </p>
-
-                        <img class="mt-[9px] ml-[14px] w-[116px]" src="../assets/images/etoile4.png"
-                            alt="4 étoiles sur 5">
-
-                        <p class="mt-[9px] ml-[14px] max-w-[280px] leading-[19px]">
-                            Apprenez à rester serein face aux défis
-                        </p>
+                        <h3 class="mt-6 ml-3.5 text-2xl font-bold">Gérer le stress</h3>
+                        <p class="mt-2 ml-3.5">Lucie Garnier | Formatrice</p>
+                        <img class="mt-2 ml-3.5" src="../assets/images/etoile4.png" alt="4 étoiles sur 5">
+                        <p class="mt-2 ml-3.5 max-w-[280px]">Apprenez à rester serein face aux défis</p>
                     </article>
-
-                    <article class="ml-[5.1%] w-[20.6%] max-md:ml-0 max-md:w-[305px]">
-                        <div class="relative h-[206px] bg-gold">
+                    <article>
+                        <div class="relative h-52">
                             <img class="h-full w-full object-cover" src="../assets/images/Fond-noir.jpg" alt=""
                                 loading="lazy">
-
                             <span
-                                class="absolute right-[11px] -bottom-[15.6px] flex h-[31.6px] w-[120px] items-center gap-2 rounded-[93px] bg-navy pl-[11px] text-white shadow-[0_4px_8px_rgba(0,0,0,.25)]">
-                                <strong class="text-[20px] tracking-[-0.3px]">15,99 €</strong>
-                                <del class="text-[10px] tracking-[-0.15px]">60 €</del>
-                            </span>
+                                class="absolute right-3 -bottom-4 flex h-8 w-[120px] items-center gap-2 rounded-full bg-navy pl-3 text-white shadow-md"><strong
+                                    class="text-xl">15,99 €</strong><del class="text-[10px]">60 €</del></span>
                         </div>
-
-                        <h3
-                            class="mt-[23px] ml-[14px] text-[24px] leading-[30px] font-bold tracking-[-0.36px] whitespace-nowrap">
-                            Travailler en équipe
-                        </h3>
-
-                        <p class="mt-2 ml-[14px] leading-5 whitespace-nowrap">
-                            David Moreau | Expert
-                        </p>
-
-                        <img class="mt-[9px] ml-[14px] w-[116px]" src="../assets/images/etoile5.png"
-                            alt="5 étoiles sur 5">
-
-                        <p class="mt-[9px] ml-[14px] max-w-[280px] leading-[19px]">
-                            Collaborez efficacement, même à distance
-                        </p>
+                        <h3 class="mt-6 ml-3.5 text-2xl font-bold">Travailler en équipe</h3>
+                        <p class="mt-2 ml-3.5">David Moreau | Expert</p>
+                        <img class="mt-2 ml-3.5" src="../assets/images/etoile5.png" alt="5 étoiles sur 5">
+                        <p class="mt-2 ml-3.5 max-w-[280px]">Collaborez efficacement, même à distance</p>
                     </article>
-
-                    <article class="ml-[6.1%] w-[20.6%] max-md:ml-0 max-md:w-[305px]">
-                        <div class="relative h-[206px] bg-gold">
+                    <article>
+                        <div class="relative h-52">
                             <img class="h-full w-full object-cover" src="../assets/images/Fond-noir.jpg" alt=""
                                 loading="lazy">
-
                             <span
-                                class="absolute right-[11px] -bottom-[15.6px] flex h-[31.6px] w-[120px] items-center gap-2 rounded-[93px] bg-navy pl-[11px] text-white shadow-[0_4px_8px_rgba(0,0,0,.25)]">
-                                <strong class="text-[20px] tracking-[-0.3px]">15,99 €</strong>
-                                <del class="text-[10px] tracking-[-0.15px]">60 €</del>
-                            </span>
+                                class="absolute right-3 -bottom-4 flex h-8 w-[120px] items-center gap-2 rounded-full bg-navy pl-3 text-white shadow-md"><strong
+                                    class="text-xl">15,99 €</strong><del class="text-[10px]">60 €</del></span>
                         </div>
-
-                        <h3
-                            class="mt-[23px] ml-[14px] text-[24px] leading-[30px] font-bold tracking-[-0.36px] whitespace-nowrap">
-                            Gérer son temps
-                        </h3>
-
-                        <p class="mt-2 ml-[14px] leading-5 whitespace-nowrap">
-                            Claire Dumas | Coach organisation
-                        </p>
-
-                        <img class="mt-[9px] ml-[14px] w-[116px]" src="../assets/images/etoile4.png"
-                            alt="4 étoiles sur 5">
-
-                        <p class="mt-[9px] ml-[14px] max-w-[280px] leading-[19px]">
-                            Optimisez vos journées et gagnez en efficacité
-                        </p>
+                        <h3 class="mt-6 ml-3.5 text-2xl font-bold">Gérer son temps</h3>
+                        <p class="mt-2 ml-3.5">Claire Dumas | Coach organisation</p>
+                        <img class="mt-2 ml-3.5" src="../assets/images/etoile4.png" alt="4 étoiles sur 5">
+                        <p class="mt-2 ml-3.5 max-w-[280px]">Optimisez vos journées et gagnez en efficacité</p>
                     </article>
-
                 </div>
-
-                <a class="mx-auto mt-[43px] flex h-10 w-[225px] items-center justify-center rounded-md bg-navy text-[15px] font-medium tracking-[-0.225px] text-white"
+                <a class="mx-auto mt-11 flex h-10 w-[225px] items-center justify-center rounded-md bg-navy text-[15px] font-medium text-white"
                     href="#recentes">Voir plus de formations</a>
             </div>
         </section>
 
         <!-- FORMATIONS RÉCENTES -->
-        <section class="bg-navy pt-7 pb-[51px] text-white max-md:pt-[30px] max-md:pb-[54px]" id="recentes">
-            <div class="mx-auto max-w-[1680px] px-[100px] max-md:px-0">
-
-                <h2
-                    class="mb-9 text-[36px] leading-[72px] font-extrabold tracking-[-0.54px] max-md:mb-[38px] max-md:px-10 max-md:text-center max-md:text-[30px] max-md:leading-[40px] max-md:tracking-[-0.45px]">
-                    Les formations récentes
-                </h2>
-
-                <div class="flex max-md:flex-col max-md:items-center max-md:gap-[56px]">
-
-                    <article class="w-[20.6%] max-md:w-[305px]">
-                        <div class="relative h-[206px] bg-gold">
+        <section class="bg-navy py-12 text-white max-md:pt-8 max-md:pb-14" id="recentes">
+            <div class="mx-auto max-w-[1680px] px-24 max-xl:px-12 max-md:px-10">
+                <h2 class="mb-12 text-4xl font-extrabold max-md:mb-10 max-md:text-center max-md:text-3xl">Les formations
+                    récentes</h2>
+                <div class="grid grid-cols-4 gap-20 max-xl:grid-cols-2 max-xl:gap-12 max-md:grid-cols-1">
+                    <article>
+                        <div class="relative h-52">
                             <img class="h-full w-full object-cover" src="../assets/images/Fond-noir.jpg" alt=""
                                 loading="lazy">
-
                             <span
-                                class="absolute right-[11px] -bottom-[15.6px] flex h-[31.6px] w-[120px] items-center gap-2 rounded-[93px] bg-white pl-[11px] text-navy shadow-[0_4px_8px_rgba(0,0,0,.25)]">
-                                <strong class="text-[20px] tracking-[-0.3px]">15,99 €</strong>
-                                <del class="text-[10px] tracking-[-0.15px]">60 €</del>
-                            </span>
+                                class="absolute right-3 -bottom-4 flex h-8 w-[120px] items-center gap-2 rounded-full bg-white pl-3 text-navy shadow-md"><strong
+                                    class="text-xl">15,99 €</strong><del class="text-[10px]">60 €</del></span>
                         </div>
-
-                        <h3
-                            class="mt-[23px] ml-[14px] text-[24px] leading-[30px] font-bold tracking-[-0.36px] whitespace-nowrap">
-                            Mieux communiquer
-                        </h3>
-
-                        <p class="mt-2 ml-[14px] leading-5 whitespace-nowrap">
-                            Julien Martel | Coach en comm.
-                        </p>
-
-                        <img class="mt-[9px] ml-[14px] w-[116px]" src="../assets/images/etoile5.png"
-                            alt="5 étoiles sur 5">
-
-                        <p class="mt-[9px] ml-[14px] max-w-[280px] leading-[19px]">
-                            Améliorez vos échanges et votre impact relationnel
-                        </p>
+                        <h3 class="mt-6 ml-3.5 text-2xl font-bold">Mieux communiquer</h3>
+                        <p class="mt-2 ml-3.5">Julien Martel | Coach en comm.</p>
+                        <img class="mt-2 ml-3.5" src="../assets/images/etoile5.png" alt="5 étoiles sur 5">
+                        <p class="mt-2 ml-3.5 max-w-[280px]">Améliorez vos échanges et votre impact relationnel</p>
                     </article>
-
-                    <article class="ml-[6.2%] w-[20.6%] max-md:ml-0 max-md:w-[305px]">
-                        <div class="relative h-[206px] bg-gold">
+                    <article>
+                        <div class="relative h-52">
                             <img class="h-full w-full object-cover" src="../assets/images/Fond-noir.jpg" alt=""
                                 loading="lazy">
-
                             <span
-                                class="absolute right-[11px] -bottom-[15.6px] flex h-[31.6px] w-[120px] items-center gap-2 rounded-[93px] bg-white pl-[11px] text-navy shadow-[0_4px_8px_rgba(0,0,0,.25)]">
-                                <strong class="text-[20px] tracking-[-0.3px]">15,99 €</strong>
-                                <del class="text-[10px] tracking-[-0.15px]">60 €</del>
-                            </span>
+                                class="absolute right-3 -bottom-4 flex h-8 w-[120px] items-center gap-2 rounded-full bg-white pl-3 text-navy shadow-md"><strong
+                                    class="text-xl">15,99 €</strong><del class="text-[10px]">60 €</del></span>
                         </div>
-
-                        <h3
-                            class="mt-[23px] ml-[14px] text-[24px] leading-[30px] font-bold tracking-[-0.36px] whitespace-nowrap">
-                            Maîtriser ses émotions
-                        </h3>
-
-                        <p class="mt-2 ml-[14px] leading-5 whitespace-nowrap">
-                            Amel Benali | Psy. du travail
-                        </p>
-
-                        <img class="mt-[9px] ml-[14px] w-[116px]" src="../assets/images/etoile5.png"
-                            alt="5 étoiles sur 5">
-
-                        <p class="mt-[9px] ml-[14px] max-w-[280px] leading-[19px]">
-                            Développez calme et intelligence émotionnelle
-                        </p>
+                        <h3 class="mt-6 ml-3.5 text-2xl font-bold">Maîtriser ses émotions</h3>
+                        <p class="mt-2 ml-3.5">Amel Benali | Psy. du travail</p>
+                        <img class="mt-2 ml-3.5" src="../assets/images/etoile5.png" alt="5 étoiles sur 5">
+                        <p class="mt-2 ml-3.5 max-w-[280px]">Développez calme et intelligence émotionnelle</p>
                     </article>
-
-                    <article class="ml-[5.1%] w-[20.6%] max-md:ml-0 max-md:w-[305px]">
-                        <div class="relative h-[206px] bg-gold">
+                    <article>
+                        <div class="relative h-52">
                             <img class="h-full w-full object-cover" src="../assets/images/Fond-noir.jpg" alt=""
                                 loading="lazy">
-
                             <span
-                                class="absolute right-[11px] -bottom-[15.6px] flex h-[31.6px] w-[120px] items-center gap-2 rounded-[93px] bg-white pl-[11px] text-navy shadow-[0_4px_8px_rgba(0,0,0,.25)]">
-                                <strong class="text-[20px] tracking-[-0.3px]">15,99 €</strong>
-                                <del class="text-[10px] tracking-[-0.15px]">60 €</del>
-                            </span>
+                                class="absolute right-3 -bottom-4 flex h-8 w-[120px] items-center gap-2 rounded-full bg-white pl-3 text-navy shadow-md"><strong
+                                    class="text-xl">15,99 €</strong><del class="text-[10px]">60 €</del></span>
                         </div>
-
-                        <h3
-                            class="mt-[23px] ml-[14px] text-[24px] leading-[30px] font-bold tracking-[-0.36px] whitespace-nowrap">
-                            Résoudre les problèmes
-                        </h3>
-
-                        <p class="mt-2 ml-[14px] leading-5 whitespace-nowrap">
-                            Thomas Rivière | Expert
-                        </p>
-
-                        <img class="mt-[9px] ml-[14px] w-[116px]" src="../assets/images/etoile4.png"
-                            alt="4 étoiles sur 5">
-
-                        <p class="mt-[9px] ml-[14px] max-w-[280px] leading-[19px]">
-                            Analysez, décidez et trouvez des solutions durables
-                        </p>
+                        <h3 class="mt-6 ml-3.5 text-2xl font-bold">Résoudre les problèmes</h3>
+                        <p class="mt-2 ml-3.5">Thomas Rivière | Expert</p>
+                        <img class="mt-2 ml-3.5" src="../assets/images/etoile4.png" alt="4 étoiles sur 5">
+                        <p class="mt-2 ml-3.5 max-w-[280px]">Analysez, décidez et trouvez des solutions durables</p>
                     </article>
-
-                    <article class="ml-[6.1%] w-[20.6%] max-md:ml-0 max-md:w-[305px]">
-                        <div class="relative h-[206px] bg-gold">
+                    <article>
+                        <div class="relative h-52">
                             <img class="h-full w-full object-cover" src="../assets/images/Fond-noir.jpg" alt=""
                                 loading="lazy">
-
                             <span
-                                class="absolute right-[11px] -bottom-[15.6px] flex h-[31.6px] w-[120px] items-center gap-2 rounded-[93px] bg-white pl-[11px] text-navy shadow-[0_4px_8px_rgba(0,0,0,.25)]">
-                                <strong class="text-[20px] tracking-[-0.3px]">15,99 €</strong>
-                                <del class="text-[10px] tracking-[-0.15px]">60 €</del>
-                            </span>
+                                class="absolute right-3 -bottom-4 flex h-8 w-[120px] items-center gap-2 rounded-full bg-white pl-3 text-navy shadow-md"><strong
+                                    class="text-xl">15,99 €</strong><del class="text-[10px]">60 €</del></span>
                         </div>
-
-                        <h3
-                            class="mt-[23px] ml-[14px] text-[24px] leading-[30px] font-bold tracking-[-0.36px] whitespace-nowrap">
-                            Leadership positif
-                        </h3>
-
-                        <p class="mt-2 ml-[14px] leading-5 whitespace-nowrap">
-                            Marc Nguyen | Consultant
-                        </p>
-
-                        <img class="mt-[9px] ml-[14px] w-[116px]" src="../assets/images/etoile4.png"
-                            alt="4 étoiles sur 5">
-
-                        <p class="mt-[9px] ml-[14px] max-w-[280px] leading-[19px]">
-                            Inspirez, motivez et fédérez votre équipe
-                        </p>
+                        <h3 class="mt-6 ml-3.5 text-2xl font-bold">Leadership positif</h3>
+                        <p class="mt-2 ml-3.5">Marc Nguyen | Consultant</p>
+                        <img class="mt-2 ml-3.5" src="../assets/images/etoile4.png" alt="4 étoiles sur 5">
+                        <p class="mt-2 ml-3.5 max-w-[280px]">Inspirez, motivez et fédérez votre équipe</p>
                     </article>
-
                 </div>
-
-                <a class="mx-auto mt-[43px] flex h-10 w-[225px] items-center justify-center rounded-md bg-white text-[15px] font-medium tracking-[-0.225px] text-navy max-md:mt-[68px]"
+                <a class="mx-auto mt-11 flex h-10 w-[225px] items-center justify-center rounded-md bg-white text-[15px] font-medium text-navy max-md:mt-16"
                     href="#avis">Voir plus de formations</a>
             </div>
         </section>
 
         <!-- AVIS CLIENTS -->
-        <section class="pt-[58px] pb-[131px] max-md:pt-6 max-md:pb-5" id="avis">
-            <div class="mx-auto max-w-[1680px] pr-[152px] pl-[150px] max-md:px-0">
-
-                <h2
-                    class="mb-[66px] text-center text-[40px] leading-9 font-black tracking-[-0.6px] uppercase max-md:mb-[30px] max-md:text-[30px]">
-                    Avis clients
-                </h2>
-
-                <div class="grid grid-cols-[689fr_665fr] gap-6 max-md:grid-cols-1 max-md:gap-[42px]">
-
+        <section class="pt-16 pb-32 max-md:pt-6 max-md:pb-5" id="avis">
+            <div class="mx-auto max-w-[1680px] px-36 max-xl:px-12 max-md:px-0">
+                <h2 class="mb-16 text-center text-[40px] leading-9 font-black uppercase max-md:mb-8 max-md:text-3xl">
+                    Avis
+                    clients</h2>
+                <div class="grid grid-cols-2 gap-6 max-md:grid-cols-1 max-md:gap-10">
                     <article>
-                        <img class="size-[139px] rounded-full object-cover max-md:mx-auto" loading="lazy"
-                            src="../assets/images/juliette.png" alt="Juliette">
-
-                        <div class="pl-[3px] max-md:pl-0">
-                            <h3 class="mt-px text-[24px] leading-9 font-bold tracking-[-0.36px] max-md:text-center">
-                                Juliette
-                            </h3>
-
-                            <img class="mt-[7px] w-[116px] max-md:mx-auto max-md:mt-1.5"
-                                src="../assets/images/etoile5.png" alt="5 étoiles sur 5">
-
-                            <p
-                                class="mt-3.5 leading-[30px] tracking-[-0.24px] text-black/80 max-md:mt-[13px] max-md:mr-[17px] max-md:ml-[30px]">
-                                J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et
-                                projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface
-                                est claire et la progression est motivante — parfait pour se former en autonomie.
-                            </p>
-                        </div>
+                        <img class="rounded-full max-md:mx-auto" src="../assets/images/juliette.png" alt="Juliette"
+                            loading="lazy">
+                        <h3 class="text-2xl leading-9 font-bold max-md:text-center">Juliette</h3>
+                        <img class="mt-2 max-md:mx-auto" src="../assets/images/etoile5.png" alt="5 étoiles sur 5">
+                        <p class="mt-3 leading-8 text-black/80 max-md:mx-8">J’ai trouvé le parcours très bien structuré
+                            :
+                            vidéos courtes, quizzes pertinents et projets pratiques qui m’ont permis d’appliquer
+                            immédiatement les notions. L’interface est claire et la progression est motivante — parfait
+                            pour
+                            se former en autonomie.</p>
                     </article>
-
                     <article>
-                        <img class="size-[139px] rounded-full object-cover max-md:mx-auto" loading="lazy"
-                            src="../assets/images/camille.png" alt="Camille">
-
-                        <div class="pl-[9px] max-md:pl-0">
-                            <h3 class="mt-px text-[24px] leading-9 font-bold tracking-[-0.36px] max-md:text-center">
-                                Camille
-                            </h3>
-
-                            <img class="mt-2.5 w-[116px] max-md:mx-auto max-md:mt-2.5"
-                                src="../assets/images/etoile5.png" alt="5 étoiles sur 5">
-
-                            <p
-                                class="mt-[11px] leading-[30px] tracking-[-0.24px] text-black/80 max-md:mt-[9px] max-md:mr-[17px] max-md:ml-[30px]">
-                                Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et
-                                les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser
-                                rapidement.
-                            </p>
-                        </div>
+                        <img class="rounded-full max-md:mx-auto" src="../assets/images/camille.png" alt="Camille"
+                            loading="lazy">
+                        <h3 class="text-2xl leading-9 font-bold max-md:text-center">Camille</h3>
+                        <img class="mt-2 max-md:mx-auto" src="../assets/images/etoile5.png" alt="5 étoiles sur 5">
+                        <p class="mt-3 leading-8 text-black/80 max-md:mx-8">Bon équilibre entre théorie et pratique. Les
+                            chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé.
+                            Idéal pour démarrer et progresser rapidement.</p>
                     </article>
-
                 </div>
             </div>
         </section>
 
         <!-- AVANTAGES -->
-        <section class="min-h-[641px] bg-cream pt-[76px] max-md:min-h-0 max-md:pt-[15px] max-md:pb-[38px]">
+        <section class="min-h-[640px] bg-cream pt-20 max-md:min-h-0 max-md:pt-6 max-md:pb-10">
             <div
-                class="mx-auto grid max-w-[1680px] grid-cols-[1fr_727px] grid-rows-[auto_1fr] items-start gap-x-16 pr-[103px] pl-[99px] max-md:grid-cols-1 max-md:grid-rows-none max-md:px-0">
-
+                class="mx-auto grid max-w-[1680px] grid-cols-2 grid-rows-[auto_1fr] gap-x-16 px-24 max-xl:gap-x-10 max-xl:px-12 max-md:grid-cols-1 max-md:px-0">
                 <h2
-                    class="mt-[3px] mb-[53px] text-[40px] leading-9 font-black tracking-[-0.6px] uppercase max-md:m-0 max-md:mb-[11px] max-md:px-10 max-md:text-center max-md:text-[30px] max-md:leading-[54px]">
-                    Les avantages Klivio
-                </h2>
-
-                <ul class="max-md:mr-[19px] max-md:ml-[30px]">
-
-                    <li
-                        class="relative mb-[18px] min-h-[30px] pl-16 text-[24px] leading-[28px] tracking-[-0.36px] text-black/80 max-md:pl-[45px] max-md:text-[20px] max-md:tracking-[-0.3px]">
-                        <span aria-hidden="true" class="sprite-icon sprite-icon-gold sprite-icon-gold-1"></span>
-                        Suivi de sa progression
-                    </li>
-
-                    <li
-                        class="relative mb-[18px] min-h-[30px] pl-16 text-[24px] leading-[28px] tracking-[-0.36px] text-black/80 max-md:pl-[45px] max-md:text-[20px] max-md:tracking-[-0.3px]">
-                        <span aria-hidden="true" class="sprite-icon sprite-icon-gold sprite-icon-gold-2"></span>
-                        Exercices et QCM pour la mise en pratique
-                    </li>
-
-                    <li
-                        class="relative mb-[18px] min-h-[30px] pl-16 text-[24px] leading-[28px] tracking-[-0.36px] text-black/80 max-md:pl-[45px] max-md:text-[20px] max-md:tracking-[-0.3px]">
-                        <span aria-hidden="true" class="sprite-icon sprite-icon-gold sprite-icon-gold-3"></span>
-                        Possibilité de télécharger/imprimer les formations
-                    </li>
-
-                    <li
-                        class="relative mb-[18px] min-h-[30px] pl-16 text-[24px] leading-[28px] tracking-[-0.36px] text-black/80 max-md:pl-[45px] max-md:text-[20px] max-md:tracking-[-0.3px]">
-                        <span aria-hidden="true" class="sprite-icon sprite-icon-gold sprite-icon-gold-4"></span>
-                        Contenu qualitatif et vérifié
-                    </li>
-
-                    <li
-                        class="relative mb-[18px] min-h-[30px] pl-16 text-[24px] leading-[28px] tracking-[-0.36px] text-black/80 max-md:pl-[45px] max-md:text-[20px] max-md:tracking-[-0.3px]">
-                        <span aria-hidden="true" class="sprite-icon sprite-icon-gold sprite-icon-gold-5"></span>
-                        Suivi en autonomie, 24h/24, 7j/7
-                    </li>
-
-                    <li
-                        class="relative mb-[18px] min-h-[30px] pl-16 text-[24px] leading-[28px] tracking-[-0.36px] text-black/80 max-md:pl-[45px] max-md:text-[20px] max-md:tracking-[-0.3px]">
-                        <span aria-hidden="true" class="sprite-icon sprite-icon-gold sprite-icon-gold-6"></span>
-                        Espaces d’échanges dédiés pour poser ses questions sur les formations
-                    </li>
-
+                    class="col-start-1 mb-14 text-[40px] leading-9 font-black uppercase max-md:col-auto max-md:mb-5 max-md:px-10 max-md:text-center max-md:text-3xl">
+                    Les avantages Klivio</h2>
+                <ul class="liste-icones icones-dorees col-start-1 max-md:col-auto max-md:px-8">
+                    <li>Suivi de sa progression</li>
+                    <li>Exercices et QCM pour la mise en pratique</li>
+                    <li>Possibilité de télécharger/imprimer les formations</li>
+                    <li>Contenu qualitatif et vérifié</li>
+                    <li>Suivi en autonomie, 24h/24, 7j/7</li>
+                    <li>Espaces d’échanges dédiés pour poser ses questions sur les formations</li>
                 </ul>
-
-                <img class="col-start-2 row-span-2 row-start-1 h-[472px] w-[727px] object-cover max-md:col-auto max-md:row-auto max-md:mx-auto max-md:h-[244px] max-md:w-[327px]"
-                    loading="lazy" src="../assets/images/avantages.jpg" alt="Personne travaillant sur son ordinateur">
-
+                <img class="col-start-2 row-span-2 row-start-1 w-full max-md:col-auto max-md:row-auto max-md:mx-auto max-md:h-60 max-md:w-80 max-md:object-cover"
+                    src="../assets/images/avantages.jpg" alt="Personne travaillant sur son ordinateur" loading="lazy">
             </div>
         </section>
 
         <!-- CRÉER SES FORMATIONS -->
-        <section class="min-h-[641px] bg-gold pt-[71px] max-md:min-h-0 max-md:pt-6 max-md:pb-4">
+        <section class="min-h-[640px] bg-gold pt-20 max-md:min-h-0 max-md:pt-6 max-md:pb-4">
             <div
-                class="mx-auto grid max-w-[1680px] grid-cols-[729px_1fr] grid-rows-[auto_1fr] items-start gap-x-[82px] pr-[84px] pl-[102px] max-md:grid-cols-1 max-md:grid-rows-none max-md:px-0">
-
+                class="mx-auto grid max-w-[1680px] grid-cols-2 grid-rows-[auto_1fr] gap-x-16 px-24 max-xl:gap-x-10 max-xl:px-12 max-md:grid-cols-1 max-md:px-0">
                 <h2
-                    class="mb-8 text-[40px] leading-[54px] font-black tracking-[-0.6px] uppercase max-md:mb-[22px] max-md:px-10 max-md:text-center max-md:text-[30px] max-md:leading-9">
-                    Créez vos formations<br>
-                    <span class="max-md:hidden">avec Klivio</span>
-                </h2>
-
-                <img class="col-start-1 row-span-2 row-start-1 mt-[5px] h-[487px] w-[729px] object-cover max-md:col-auto max-md:row-auto max-md:mx-auto max-md:mt-0 max-md:h-[243px] max-md:w-[324px]"
-                    loading="lazy" src="../assets/images/become-author.jpg" alt="Préparation d'une formation">
-
-                <ul class="-ml-0.5 max-md:mt-5 max-md:mr-5 max-md:ml-[30px]">
-
-                    <li
-                        class="relative mb-[18px] min-h-[30px] max-w-[683px] pl-[67px] text-[24px] leading-[28px] tracking-[-0.36px] text-black/80 max-md:text-[20px] max-md:tracking-[-0.3px]">
-                        <span aria-hidden="true" class="sprite-icon sprite-icon-white sprite-icon-white-1"></span>
-                        Commission unique, au pourcentage sur les ventes
-                    </li>
-
-                    <li
-                        class="relative mb-[18px] min-h-[30px] max-w-[683px] pl-[67px] text-[24px] leading-[28px] tracking-[-0.36px] text-black/80 max-md:text-[20px] max-md:tracking-[-0.3px]">
-                        <span aria-hidden="true" class="sprite-icon sprite-icon-white sprite-icon-white-2"></span>
-                        Mise en avant sur la plateforme
-                    </li>
-
-                    <li
-                        class="relative mb-[18px] min-h-[30px] max-w-[683px] pl-[67px] text-[24px] leading-[28px] tracking-[-0.36px] text-black/80 max-md:text-[20px] max-md:tracking-[-0.3px]">
-                        <span aria-hidden="true" class="sprite-icon sprite-icon-white sprite-icon-white-3"></span>
-                        Contrôle total sur le cours : contenu, prix
-                    </li>
-
-                    <li
-                        class="relative mb-[18px] min-h-[30px] max-w-[683px] pl-[67px] text-[24px] leading-[28px] tracking-[-0.36px] text-black/80 max-md:text-[20px] max-md:tracking-[-0.3px]">
-                        <span aria-hidden="true" class="sprite-icon sprite-icon-white sprite-icon-white-4"></span>
-                        Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos,
+                    class="col-start-2 mb-8 text-[40px] leading-14 font-black uppercase max-md:col-auto max-md:mb-6 max-md:px-10 max-md:text-center max-md:text-3xl max-md:leading-9">
+                    Créez vos formations<br><span class="max-md:hidden">avec Klivio</span></h2>
+                <img class="col-start-1 row-span-2 row-start-1 w-full max-md:col-auto max-md:row-auto max-md:mx-auto max-md:h-60 max-md:w-80 max-md:object-cover"
+                    src="../assets/images/become-author.jpg" alt="Préparation d'une formation" loading="lazy">
+                <ul class="liste-icones icones-blanches col-start-2 max-md:col-auto max-md:mt-5 max-md:px-8">
+                    <li>Commission unique, au pourcentage sur les ventes</li>
+                    <li>Mise en avant sur la plateforme</li>
+                    <li>Contrôle total sur le cours : contenu, prix</li>
+                    <li>Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos,
                         téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la
-                        facturation, etc
-                    </li>
-
-                    <li
-                        class="relative mb-[18px] min-h-[30px] max-w-[683px] pl-[67px] text-[24px] leading-[28px] tracking-[-0.36px] text-black/80 max-md:text-[20px] max-md:tracking-[-0.3px]">
-                        <span aria-hidden="true" class="sprite-icon sprite-icon-white sprite-icon-white-5"></span>
-                        Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur
-                    </li>
-
+                        facturation, etc</li>
+                    <li>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur</li>
                 </ul>
             </div>
         </section>
 
         <!-- À PROPOS -->
-        <section class="bg-[linear-gradient(90deg,var(--color-cream)_50%,var(--color-navy)_50%)] max-md:bg-none">
-            <div
-                class="mx-auto grid min-h-[740px] max-w-[1680px] grid-cols-[850fr_830fr] max-md:min-h-0 max-md:grid-cols-1">
-
-                <div class="bg-cream pt-[184px] pr-[61px] pl-[103px] max-md:px-[18px] max-md:pt-[30px] max-md:pb-2.5">
-
-                    <h2
-                        class="mb-[41px] text-[40px] leading-9 font-black tracking-[-0.6px] uppercase max-md:mb-[21px] max-md:max-w-[328px] max-md:text-center max-md:text-[30px]">
-                        À propos de Klivio
-                    </h2>
-
-                    <p class="mb-[18px] text-[18px] leading-[28px] tracking-[-0.27px]">
-                        Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative.
-                        Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu,
-                        reconnaissant la qualité de leur travail.
-                    </p>
-
-                    <p class="mb-[18px] text-[18px] leading-[28px] tracking-[-0.27px]">
-                        Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour
-                        explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté
-                        totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle
-                        d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités
-                        d'apprentissage de qualité.
-                    </p>
-                </div>
-
-                <div class="flex items-center justify-center bg-navy max-md:h-[370px]">
-                    <img class="w-[430px] max-md:w-[214px]" src="../assets/images/klivio-logo-dore.png"
-                        alt="Logo Klivio">
-                </div>
+        <section class="grid min-h-[740px] grid-cols-2 max-md:min-h-0 max-md:grid-cols-1">
+            <div class="bg-cream px-24 pt-44 max-xl:px-12 max-xl:py-24 max-md:px-5 max-md:py-8">
+                <h2
+                    class="mb-10 text-[40px] leading-9 font-black uppercase max-md:mb-5 max-md:text-center max-md:text-3xl">
+                    À propos de Klivio</h2>
+                <p class="mb-4 text-lg">Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre
+                    approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de
+                    contenu, reconnaissant la qualité de leur travail.</p>
+                <p class="mb-4 text-lg">Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité
+                    nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant
+                    une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment
+                    le
+                    socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités
+                    d'apprentissage de qualité.</p>
+            </div>
+            <div class="flex items-center justify-center bg-navy max-md:h-96">
+                <img class="max-xl:w-72 max-md:w-52" src="../assets/images/klivio-logo-dore.png" alt="Logo Klivio">
             </div>
         </section>
 
         <!-- CONTACT -->
-        <section class="pt-[59px] pb-[77px] max-md:pt-[25px] max-md:pb-[38px]" id="contact">
-            <div class="mx-auto max-w-[1680px] px-[172px] max-md:px-0">
-
+        <section class="pt-16 pb-20 max-md:pt-6 max-md:pb-10" id="contact">
+            <div class="mx-auto max-w-[1680px] px-40 max-xl:px-12 max-md:px-5">
                 <h2
-                    class="text-center text-[40px] leading-9 font-black tracking-[-0.6px] uppercase after:mx-auto after:mt-[39px] after:block after:h-px after:w-[350px] after:bg-gold/60 max-md:px-5 max-md:text-[30px] max-md:after:hidden">
-                    Nous contacter
-                </h2>
-
+                    class="text-center text-[40px] leading-9 font-black uppercase after:mx-auto after:mt-10 after:block after:h-px after:w-[350px] after:bg-gold max-md:text-3xl max-md:after:hidden">
+                    Nous contacter</h2>
                 <form
-                    class="mt-[55px] grid grid-cols-2 gap-x-[138px] gap-y-14 max-md:mt-[35px] max-md:mr-[22px] max-md:ml-[15px] max-md:grid-cols-1 max-md:gap-[21px]">
-
-                    <input
-                        class="h-[45.3px] bg-navy px-[17px] text-[15px] leading-6 tracking-[-0.225px] text-white placeholder:text-white"
-                        type="text" placeholder="Nom" aria-label="Nom">
-
-                    <input
-                        class="h-[45.3px] bg-navy px-[17px] text-[15px] leading-6 tracking-[-0.225px] text-white placeholder:text-white"
-                        type="email" placeholder="Email" aria-label="Email">
-
+                    class="mt-14 grid grid-cols-2 gap-x-36 gap-y-14 max-xl:gap-x-12 max-md:mt-8 max-md:grid-cols-1 max-md:gap-5">
+                    <input class="h-11 bg-navy px-4 text-[15px] text-white placeholder:text-white" type="text"
+                        placeholder="Nom" aria-label="Nom">
+                    <input class="h-11 bg-navy px-4 text-[15px] text-white placeholder:text-white" type="email"
+                        placeholder="Email" aria-label="Email">
                     <textarea
-                        class="col-span-full h-[194.64px] resize-none bg-navy px-[17px] py-[15px] text-[15px] leading-6 tracking-[-0.225px] text-white placeholder:text-white max-md:h-[185px]"
+                        class="col-span-2 h-48 resize-none bg-navy p-4 text-[15px] text-white placeholder:text-white max-md:col-span-1"
                         placeholder="Votre message" aria-label="Votre message"></textarea>
-
                     <button
-                        class="col-span-full -mt-px flex h-[45.3px] w-[351.56px] cursor-pointer items-center justify-center justify-self-center rounded-md bg-gold text-[15px] font-medium tracking-[-0.225px] text-navy max-md:mt-0 max-md:ml-[3px] max-md:w-[356px] max-md:justify-self-start"
-                        type="submit">
-                        Envoyer
-                    </button>
+                        class="col-span-2 flex h-11 w-[350px] cursor-pointer items-center justify-center justify-self-center rounded-md bg-gold text-[15px] font-medium max-md:col-span-1 max-md:w-full"
+                        type="submit">Envoyer</button>
                 </form>
             </div>
         </section>
@@ -589,19 +314,15 @@
     </main>
 
     <!-- FOOTER -->
-    <footer
-        class="border-t-[18px] [border-image:linear-gradient(90deg,#c9a45c_2.38%,#ead9b0)_1] bg-navy text-[15px] leading-6 tracking-[-0.225px] text-white">
-
-        <div class="mx-auto max-w-[1680px] pr-[102px] pl-[96px] max-md:px-0">
-
+    <footer class="footer-degrade bg-navy text-[15px] text-white">
+        <div class="mx-auto max-w-[1680px] px-24 max-xl:px-12 max-md:px-0">
             <div
-                class="flex items-start gap-[65px] pt-[102px] pb-[29px] max-md:flex-col max-md:items-center max-md:gap-0 max-md:pt-[45px] max-md:pb-[46px] max-md:text-center">
+                class="flex items-start gap-16 pt-24 pb-8 max-xl:flex-wrap max-xl:gap-10 max-md:flex-col max-md:items-center max-md:gap-0 max-md:py-12 max-md:text-center">
+                <img class="mr-56 w-60 max-xl:mr-0 max-md:mb-10" src="../assets/images/klivio-logo-dore.png"
+                    alt="Klivio">
 
-                <img class="-mt-[11px] mr-[223px] w-[243px] max-md:m-0 max-md:mb-[43px]"
-                    src="../assets/images/klivio-logo-dore.png" alt="Klivio">
-
-                <div class="w-[173px] max-md:mb-[29px] max-md:w-auto">
-                    <h3 class="mb-4 text-[15px] font-bold">Mentions légales</h3>
+                <div class="w-44 max-md:mb-8 max-md:w-auto">
+                    <h3 class="mb-4 font-bold">Mentions légales</h3>
                     <a class="block" href="#">CGU</a>
                     <a class="block" href="#">CGV</a>
                     <a class="block" href="#">FAQ</a>
@@ -609,62 +330,39 @@
                 </div>
 
                 <div>
-                    <h3 class="mb-4 text-[15px] font-bold">Coordonnées</h3>
-
-                    <ul class="max-md:pr-3 max-md:text-left">
-
-                        <li class="flex items-start gap-[19px] max-md:gap-4">
-                            <img class="size-6 shrink-0" src="../assets/images/marker-02.png" alt="">
-                            <span>1 place république,<br>75003 Paris</span>
-                        </li>
-
-                        <li class="mb-[7px] flex items-start gap-[19px] max-md:gap-4">
-                            <img class="size-6 shrink-0" src="../assets/images/phone.png" alt="">
-                            <span>01.02.03.04.05</span>
-                        </li>
-
-                        <li class="flex items-start gap-[19px] max-md:gap-4">
-                            <img class="size-6 shrink-0" src="../assets/images/mail-01.png" alt="">
-                            <span>contact@klivio.fr</span>
-                        </li>
-
+                    <h3 class="mb-4 font-bold">Coordonnées</h3>
+                    <ul class="max-md:text-left">
+                        <li class="mb-1 flex items-start gap-5"><img src="../assets/images/marker-02.png" alt=""><span>1
+                                place
+                                république,<br>75003 Paris</span></li>
+                        <li class="mb-1 flex items-start gap-5"><img src="../assets/images/phone.png"
+                                alt=""><span>01.02.03.04.05</span></li>
+                        <li class="mb-1 flex items-start gap-5"><img src="../assets/images/mail-01.png"
+                                alt=""><span>contact@klivio.fr</span></li>
                     </ul>
                 </div>
 
                 <div class="ml-auto flex flex-col gap-3 max-md:hidden">
-                    <a class="flex h-10 w-[130px] items-center justify-center rounded-md bg-white text-[15px] font-medium tracking-[-0.225px] text-navy"
+                    <a class="flex h-10 w-[130px] items-center justify-center rounded-md bg-white text-[15px] font-medium text-navy"
                         href="#">Connexion</a>
-
-                    <a class="flex h-10 w-[130px] items-center justify-center rounded-md bg-gold text-[15px] font-medium tracking-[-0.225px] text-navy"
+                    <a class="flex h-10 w-[130px] items-center justify-center rounded-md bg-gold text-[15px] font-medium text-navy"
                         href="#">Inscription</a>
                 </div>
             </div>
 
-            <div class="flex items-start justify-between border-t-2 border-gold pt-6 pb-[127px] max-md:hidden">
-
-                <p>© Klivio - 2025</p>
-
-                <div class="mt-3.5 flex items-center">
-                    <span class="w-24 text-right">Suivez - nous</span>
-
-                    <a class="ml-6 block w-[30px] text-center text-[30px] leading-[30px]" href="#"
-                        aria-label="Facebook">
-                        <i class="fa-brands fa-facebook" aria-hidden="true"></i>
-                    </a>
-
-                    <a class="ml-[21px] block w-[30px] text-center text-[30px] leading-[30px]" href="#" aria-label="X">
-                        <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
-                    </a>
-
-                    <a class="ml-[21px] block w-[30px] text-center text-[30px] leading-[30px]" href="#"
-                        aria-label="Instagram">
-                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
-                    </a>
-
-                    <a class="ml-[15px] block w-[30px] text-center text-[30px] leading-[30px]" href="#"
-                        aria-label="LinkedIn">
-                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-                    </a>
+            <div
+                class="flex justify-between border-t-2 border-gold pt-6 pb-32 max-md:flex-col max-md:items-center max-md:pt-5 max-md:pb-8">
+                <p>© Klivio - 2026</p>
+                <div class="mt-4 flex items-center">
+                    <span>Suivez-nous</span>
+                    <a class="ml-5 text-3xl" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"
+                            aria-hidden="true"></i></a>
+                    <a class="ml-5 text-3xl" href="#" aria-label="X"><i class="fa-brands fa-x-twitter"
+                            aria-hidden="true"></i></a>
+                    <a class="ml-5 text-3xl" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"
+                            aria-hidden="true"></i></a>
+                    <a class="ml-5 text-3xl" href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"
+                            aria-hidden="true"></i></a>
                 </div>
             </div>
         </div>
