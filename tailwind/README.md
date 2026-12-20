@@ -65,9 +65,9 @@ Ces couleurs s'utilisent ensuite dans les classes, par exemple `bg-navy`, `text-
 ## Responsive
 
 - **Sans préfixe** : ordinateur
-- **`max-xl:`** (moins de 1280px) : menu burger, 2 cartes de formation par ligne
+- **`max-xl:`** (moins de 1280px) : marges du menu réduites, 2 cartes de formation par ligne
+- **`max-lg:`** (moins de 1024px) : menu burger à la place de la navigation
 - **`max-md:`** (moins de 768px) : mobile, tout sur une colonne
-
 ## Installation
 
 Depuis la racine du projet :
