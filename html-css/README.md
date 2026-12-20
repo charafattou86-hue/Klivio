@@ -48,7 +48,7 @@ Le fichier `style.css` est découpé en sections numérotées :
 10. Contact
 11. Footer
 12. Écrans moyens (moins de 1300px)
-13. Tablette (moins de 1024px) : menu burger
+13. Tablette (moins de 1024px)
 14. Mobile (moins de 768px)
 
 ## Choix techniques
