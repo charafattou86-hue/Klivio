@@ -758,14 +758,8 @@
     }
   }
   @media (width < 48rem) {
-    .max-md\:col-auto {
-      grid-column: auto;
-    }
     .max-md\:col-span-1 {
       grid-column: span 1 / span 1;
-    }
-    .max-md\:row-auto {
-      grid-row: auto;
     }
     .max-md\:mx-8 {
       margin-inline: calc(var(--spacing) * 8);
@@ -808,9 +802,6 @@
     }
     .max-md\:h-\[362px\] {
       height: 362px;
-    }
-    .max-md\:min-h-0 {
-      min-height: 0px;
     }
     .max-md\:w-52 {
       width: calc(var(--spacing) * 52);
