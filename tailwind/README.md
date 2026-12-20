@@ -66,8 +66,10 @@ Ces couleurs s'utilisent ensuite dans les classes, par exemple `bg-navy`, `text-
 
 - **Sans préfixe** : ordinateur
 - **`max-xl:`** (moins de 1280px) : marges du menu réduites, 2 cartes de formation par ligne
-- **`max-lg:`** (moins de 1024px) : menu burger à la place de la navigation
+- **`max-lg:`** (moins de 1024px) : menu burger, titres plus petits, sections Avantages, Créateurs et À propos sur une seule colonne
 - **`max-md:`** (moins de 768px) : mobile, tout sur une colonne
+
+Les images des cartes gardent toujours les mêmes proportions grâce à la classe `aspect-3/2`, quelle que soit la largeur de l'écran.
 ## Installation
 
 Depuis la racine du projet :

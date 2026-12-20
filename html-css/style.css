@@ -260,10 +260,10 @@ header .boutons {
     gap: 75px;
 }
 
-/* Image de la carte */
+/* Image de la carte : toujours les mêmes proportions (3 de large pour 2 de haut) */
 .carte-image {
     position: relative;
-    height: 206px;
+    aspect-ratio: 3 / 2;
 }
 
 .carte-image img {
@@ -743,7 +743,7 @@ footer .boutons {
 }
 
 
-/* ========== 13. TABLETTE (moins de 1024px) : menu burger ========== */
+/* ========== 13. TABLETTE (moins de 1024px) ========== */
 
 @media (max-width: 1024px) {
 
@@ -792,6 +792,69 @@ footer .boutons {
     .menu-burger a {
         display: block;
         padding: 12px 16px;
+    }
+
+    /* Titres un peu plus petits */
+    .titre {
+        font-size: 32px;
+    }
+
+    .createurs .titre {
+        line-height: 40px;
+    }
+
+    /* Avantages et Créateurs : tout sur une colonne */
+    .deux-colonnes {
+        min-height: 0;
+        padding: 60px 0;
+    }
+
+    .deux-colonnes .conteneur {
+        grid-template-columns: 1fr;
+        row-gap: 30px;
+    }
+
+    .deux-colonnes .titre,
+    .deux-colonnes ul,
+    .deux-colonnes img {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .deux-colonnes .titre {
+        margin-bottom: 0;
+    }
+
+    .deux-colonnes img {
+        width: 600px;
+        margin: 0 auto;
+    }
+
+    /* À propos : le texte au-dessus du logo */
+    .a-propos {
+        grid-template-columns: 1fr;
+        min-height: 0;
+    }
+
+    .a-propos-texte {
+        padding: 60px 50px;
+    }
+
+    .a-propos-logo {
+        height: 320px;
+    }
+
+    /* Footer : les boutons sont déjà dans le menu burger */
+    .footer-haut {
+        justify-content: space-between;
+    }
+
+    footer .boutons {
+        display: none;
+    }
+
+    .footer-bas {
+        padding-bottom: 40px;
     }
 }
 
@@ -896,20 +959,9 @@ footer .boutons {
         margin: 12px 20px 0 30px;
     }
 
-    /* Avantages et Créateurs : tout sur une colonne */
-    .deux-colonnes {
-        min-height: 0;
-    }
-
+    /* Avantages et Créateurs */
     .deux-colonnes .conteneur {
-        grid-template-columns: 1fr;
-    }
-
-    .deux-colonnes .titre,
-    .deux-colonnes ul,
-    .deux-colonnes img {
-        grid-column: auto;
-        grid-row: auto;
+        row-gap: 0;
     }
 
     .deux-colonnes .titre {
@@ -959,12 +1011,7 @@ footer .boutons {
         display: none;
     }
 
-    /* À propos : texte au-dessus du logo */
-    .a-propos {
-        grid-template-columns: 1fr;
-        min-height: 0;
-    }
-
+    /* À propos */
     .a-propos-texte {
         padding: 30px 18px 10px;
     }
@@ -1035,10 +1082,6 @@ footer .boutons {
 
     .coordonnees {
         text-align: left;
-    }
-
-    footer .boutons {
-        display: none;
     }
 
     .footer-bas {

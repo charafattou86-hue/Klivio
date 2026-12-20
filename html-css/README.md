@@ -65,8 +65,10 @@ Le fichier `style.css` est découpé en sections numérotées :
 
 - **Plus de 1300px** : mise en page de la maquette desktop
 - **Moins de 1300px** : marges réduites, 2 cartes de formation par ligne
-- **Moins de 1024px** : menu burger à la place de la navigation
+- **Moins de 1024px** : menu burger, titres plus petits, sections Avantages, Créateurs et À propos sur une seule colonne
 - **Moins de 768px** : mise en page de la maquette mobile, tout sur une colonne
+
+Les images des cartes gardent toujours les mêmes proportions grâce à `aspect-ratio`, quelle que soit la largeur de l'écran.
 
 ## Accessibilité
 
